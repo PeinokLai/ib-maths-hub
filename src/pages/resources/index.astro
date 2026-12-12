@@ -1682,7 +1682,7 @@ const resources = [
   },
 ];
 
-// Randomly select one Notes resource from each course
+// Collect all Notes resources for browser-side random selection
 const courses = [
   "Grade 9 · MYP",
   "Grade 10 · MYP",
@@ -1690,26 +1690,11 @@ const courses = [
   "Math AI",
 ];
 
-const featuredResources = courses
-  .map((course) => {
-    const courseNotes = resources.filter(
-      (resource) =>
-        resource.course === course &&
-        resource.type === "Notes"
-    );
-
-    if (courseNotes.length === 0) return undefined;
-
-    const randomIndex = Math.floor(
-      Math.random() * courseNotes.length
-    );
-
-    return courseNotes[randomIndex];
-  })
-  .filter(
-    (resource): resource is (typeof resources)[number] =>
-      resource !== undefined
-  );
+const featuredResources = resources.filter(
+  (resource) =>
+    courses.includes(resource.course) &&
+    resource.type === "Notes"
+);
 
 const selectedTopic = Astro.url.searchParams.get("topic") || "";
 const selectedCourse = Astro.url.searchParams.get("course") || "";
@@ -1873,14 +1858,18 @@ const exerciseGroups = [
                   <p class="eyebrow">CURATED FOR STUDENTS</p>
                   <h2>Featured resources</h2>
                 </div>
-                <span class="count">
-                  {featuredResources.length} resources
+                <span class="count" id="featured-count">
+                  {courses.length} resources
                 </span>
               </div>
 
               <div class="resource-grid featured-grid">
                 {featuredResources.map((resource) => (
-                  <article class="resource-card">
+                  <article
+                    class="resource-card"
+                    data-featured-course={resource.course}
+                    hidden
+                  >
                     <div class="card-meta">
                       <div class="card-meta-left">
                         <span class="resource-type notes-badge">
@@ -2016,6 +2005,42 @@ const exerciseGroups = [
           const hasResourceFilters = Boolean(
             selectedCourse || selectedTopic || selectedSubtopic
           );
+          
+          // Randomly display one Featured Resource per course on each page visit
+          if (featuredResourcesSection && !hasResourceFilters) {
+            const featuredCards = Array.from(
+              featuredResourcesSection.querySelectorAll("[data-featured-course]")
+            );
+
+            const featuredCourses = [
+              ...new Set(
+                featuredCards.map((card) => card.dataset.featuredCourse)
+              )
+            ];
+
+            let visibleCount = 0;
+
+            featuredCourses.forEach((course) => {
+              const courseCards = featuredCards.filter(
+                (card) => card.dataset.featuredCourse === course
+              );
+
+              if (courseCards.length === 0) return;
+
+              const randomIndex = Math.floor(
+                Math.random() * courseCards.length
+              );
+
+              courseCards[randomIndex].hidden = false;
+              visibleCount++;
+            });
+
+            const featuredCount = document.querySelector("#featured-count");
+
+            if (featuredCount) {
+              featuredCount.textContent = `${visibleCount} resources`;
+            }
+          }
 
           const notesSection = document.querySelector(
             "#notes-grid"
