@@ -1,0 +1,2389 @@
+
+---
+
+const branches = [
+  {
+    name: "Grade 9 · MYP",
+    topics: [
+      "Number",
+      "Algebra",
+      "Geometry & Trigonometry",
+      "Statistics & Probability",
+    ],
+  },
+  {
+    name: "Grade 10 · MYP",
+    topics: [
+      "Number",
+      "Algebra",
+      "Geometry & Trigonometry",
+      "Statistics & Probability",
+    ],
+  },
+  {
+    name: "Math AA",
+    topics: [
+      "Number and Algebra",
+      "Functions",
+      "Geometry and Trigonometry",
+      "Statistics and Probability",
+      "Calculus",
+    ],
+  },
+  {
+    name: "Math AI",
+    topics: [
+      "Number and Algebra",
+      "Functions",
+      "Geometry and Trigonometry",
+      "Statistics and Probability",
+      "Calculus",
+    ],
+  },
+];
+
+const detailedTopics = {
+  "Math AI": {
+    "Number and Algebra": [
+      "1A. Basic Algebra",
+      "1B. Complex Numbers – Matrices (HL)",
+    ],
+    "Functions": [
+      "2A. Theory of Functions",
+      "2B. Modelling with Functions",
+    ],
+    "Geometry and Trigonometry": [
+      "3A. Trigonometry",
+      "3B. Vectors – Graph Theory (HL)",
+    ],
+    "Statistics and Probability": [
+      "4A. Descriptive Statistics – Probability",
+      "4B. Inferential Statistics",
+    ],
+    "Calculus": [
+      "5A. Differentiation",
+      "5B. Integration",
+    ],
+  },
+};
+
+
+const resources = [
+  // ==================== MATH AI RESOURCES ====================
+  
+  // ---------- NUMBER AND ALGEBRA ----------
+
+  // 1A. Basic Algebra
+  {
+    title: "Basic Algebra",
+    category: "Number and Algebra",
+    subtopic: "1A. Basic Algebra",
+    type: "Notes",
+    description: "Study notes covering basic algebra.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/260rrmu6gvg5mvg0gex5m/Topic-1A.-Basic-algebra.pdf?rlkey=a2dnldkrhejcad7ocmnt4rv9d&dl=0",
+  },
+  {
+    title: "Numbers: Rounding and Percentage Error",
+    category: "Number and Algebra",
+    subtopic: "1A. Basic Algebra",
+    type: "Exercises",
+    description: "Practice questions on rounding and percentages errors.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/i1llb8wx0oy3lnsbq77pc/MAI-1.1-NUMBERS-ROUNDING-PERCENTAGE-ERROR.pdf?rlkey=lonugc2v20lsfanmx4liyt6zt&e=1&dl=0",
+  },
+  {
+    title: "Exponents – Systems",
+    category: "Number and Algebra",
+    subtopic: "1A. Basic Algebra",
+    type: "Exercises",
+    description: "Practice questions on exponents and systems of linear equations.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/gxhw12zmwmou2aivp9tde/MAI-1.2-1.3-EXPONENTS-SYSTEMS-OF-LINEAR-EQUATIONS.pdf?rlkey=a0o1dbvxpl8xle7eud0wuc8yq&dl=0",
+  },
+  {
+    title: "Arithmetic Sequences",
+    category: "Number and Algebra",
+    subtopic: "1A. Basic Algebra",
+    type: "Exercises",
+    description: "Practice questions on arithmetic sequences.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/rycuxzlqes80swdnsi0lc/MAI-1.4-1.5-ARITHMETIC-SEQUENCES.pdf?rlkey=xfern6yuzl4ibxnsk66l54ihr&dl=0",
+  },
+  {
+    title: "Geometric Sequences",
+    category: "Number and Algebra",
+    subtopic: "1A. Basic Algebra",
+    type: "Exercises",
+    description: "Practice questions on geometric sequences.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/dp9sajh8oc5s7nl6p7ltr/MAI-1.6-GEOMETRIC-SEQUENCES.pdf?rlkey=cd2va640kfav9pbj5wtisde6v&dl=0",
+  },
+  {
+    title: "Infinite Series",
+    category: "Number and Algebra",
+    subtopic: "1A. Basic Algebra",
+    type: "Exercises",
+    description: "HL practice questions on infinite series.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/2ytw009sjlh230vu1uy63/MAI-1.7-INFINITE-SERIES.pdf?rlkey=cpfnoyrlhk60ir3781tbgcxnf&dl=0",
+  },
+
+  // 1B. Complex Numbers – Matrices (HL)
+
+  {
+    title: "Complex Numbers – Matrices",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Notes",
+    description: "Study notes on complex numbers and matrices.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/74vztq5u1nikd2ny0hp5x/Topic-1B.-Complex-numbers-Matrices.pdf?rlkey=86eubfi7isixvib0hb1jzpumy&dl=0",
+  },
+  {
+    title: "Complex Numbers (Cartesian Form)",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Exercises",
+    description: "HL practice questions on complex numbers in Cartesian form.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/7dyt1ltaht1mhgqz47w0e/MAI-1.8-COMPLEX-NUMBERS-CARTESIAN-FORM.pdf?rlkey=8jzlq2uval9r2f68z0h4nyo32&dl=0",
+  },
+  {
+    title: "Complex Numbers (Polar Form)",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Exercises",
+    description: "HL practice questions on complex numbers in polar form.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/4a5n77e5rvu9uhzc7p9fp/MAI-1.9-1.11-COMPLEX-NUMBERS-POLAR-FORM.pdf?rlkey=ivwx5py6ptfx8pfnkf6k5f54w&dl=0",
+  },
+  {
+    title: "Matrices",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Exercises",
+    description: "HL practice questions on matrices.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/d1u6f58pmsi6heyg0hp6z/MAI-1.12-1.13-MATRICES.pdf?rlkey=8u69hab7t6exaigcrqbx6rzbc&dl=0",
+  },
+  {
+    title: "Matrix Equations – The System AX=B",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Exercises",
+    description: "HL practice questions on matrix equations and linear systems.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/5dozhb8oiw8pmf21227ti/MAI-1.14-MATRIX-EQUATIONS-THE-LINEAR-SYSTEM-AX-B.pdf?rlkey=f0dwxwfqzb10os8jixu83mrtm&dl=0",
+  },
+  {
+    title: "Transformation of Matrices",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Exercises",
+    description: "HL practice questions on matrix transformations.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/s3wpo2ksniscch686mjao/MAI-1.15-TRANSFORMATION-MATRICES.pdf?rlkey=lqd9i98dyskkk78eh2zpahhuy&dl=0",
+  },
+  {
+    title: "Eigenvalues – Eigenvectors",
+    category: "Number and Algebra",
+    subtopic: "1B. Complex Numbers – Matrices (HL)",
+    type: "Exercises",
+    description: "HL practice questions on eigenvalues and eigenvectors.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/3hi676ylql9mazudh3e0e/MAI-1.16-EIGENVALUES-EIGENVECTORS.pdf?rlkey=b2sz8fremk4wztsctdn72b96r&dl=0",
+  },
+
+  // ---------- FUNCTIONS ----------
+
+  // 2A. Theory of Functions
+
+  {
+    title: "Theory of Functions",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Notes",
+    description: "Study notes covering the theory of functions.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/jyc00iec0rnp5b8ldkbfb/Topic-2A.-Theory-of-functions.pdf?rlkey=4l6sryfbxf56w8xoz3kb6uc4d&dl=0"
+  },
+  {
+    title: "Lines",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "Practice questions on lines.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/77dy5tse0ce017athben2/MAI-2.1-LINES.pdf?rlkey=x6jgtrcaf35e1fq03b1qvz81m&dl=0"
+  },
+  {
+    title: "Quadratics",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "Practice questions on quadratic functions.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/ps2z4wtd3qoorf29n4lel/MAI-2.2-QUADRATICS.pdf?rlkey=l36ti9f6dhplcybk97xe5onhr&dl=0"
+  },
+  {
+    title: "Functions",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "Practice questions on functions.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/ew03zyqkmj74un5gn7qon/MAI-2.3-2.4-FUNCTIONS.pdf?rlkey=8krtnkjdkk4cjil96t0j5odxh&st=ea482u93&dl=0"
+  },
+  {
+    title: "Exponents & Logarithms – I",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "Practice questions on exponents and logarithms.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/joq66orgd3iici5r51idc/MAI-2.5-2.6-EXPONENTS-AND-LOGARITHMS-I.pdf?rlkey=ocsfpp1hh4vsldst9xmbdbml6&dl=0"
+  },
+  {
+    title: "Composition – Inverse Functions",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "HL practice questions on composition and inverse functions.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/fe8pmhvhsynju6mw99fbx/MAI-2.7-2.8-COMPOSITION-INVERSE-FUNCTIONS.pdf?rlkey=7p3fn47fdtq171vytxz67bepm&dl=0"
+  },
+  {
+    title: "Transformations",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "HL practice questions on function transformations.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/xwqmlcpyg9gcnkl5p54vy/MAI-2.9-TRANSFORMATIONS.pdf?rlkey=wicemuptxl8401tlvdvx27lis&dl=0"
+  },
+  {
+    title: "Asymptotes",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "HL practice questions on asymptotes.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/9q7iukqo59p2aa5hhuvxi/MAI-2.10-ASYMPTOTES.pdf?rlkey=0mnfdi46o1nd2z31h01f2r4yl&dl=0"
+  },
+  {
+    title: "Exponents & Logarithms – II",
+    category: "Functions",
+    subtopic: "2A. Theory of Functions",
+    type: "Exercises",
+    description: "HL practice questions on exponents and logarithms.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/70ymsfmmy3c9vjq2dqkka/MAI-2.11-2.12-EXPONENTS-AND-LOGARITHMS-II.pdf?rlkey=1gbsiwf3i3794u1mb9dmfl5jz&dl=0"
+  },
+
+  // 2B. Modelling with Functions
+
+  {
+    title: "Modelling with Functions",
+    category: "Functions",
+    subtopic: "2B. Modelling with Functions",
+    type: "Notes",
+    description: "Study notes covering mathematical modelling with functions.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/lw8wwpx93rdmovmnjju2s/Topic-2B.-Modelling-with-functions.pdf?rlkey=v38xszkpb6f2mwz4bqjwqwgtj&dl=0"
+  },
+  {
+    title: "Polynomial Models",
+    category: "Functions",
+    subtopic: "2B. Modelling with Functions",
+    type: "Exercises",
+    description: "Practice questions on polynomial models.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/vlitlflkl5wegm2cas4fo/MAI-2.13-2.14-POLYNOMIAL-MODELS.pdf?rlkey=awzy7cwsuo1ie0sst4ch1perp&dl=0"
+  },
+  {
+    title: "Power and Exponential Models",
+    category: "Functions",
+    subtopic: "2B. Modelling with Functions",
+    type: "Exercises",
+    description: "Practice questions on power and exponential models.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/ti5zq4mqx9zhvqw2qowz9/MAI-2.15-2.16-POWER-AND-EXPONENTIAL-MODELS.pdf?rlkey=1y3qlx3dnwpgh8skfefftklf5&dl=0"
+  },
+  {
+    title: "Sinusoidal Models",
+    category: "Functions",
+    subtopic: "2B. Modelling with Functions",
+    type: "Exercises",
+    description: "Practice questions on sinusoidal models.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/1vvsv2lqwceoo3gav7wl7/MAI-2.17-SINUSOIDAL-MODEL.pdf?rlkey=u2dn32wag6v96y7cjtiodv5bb&dl=0"
+  },
+  {
+    title: "Voronoi Diagrams",
+    category: "Functions",
+    subtopic: "2B. Modelling with Functions",
+    type: "Exercises",
+    description: "Practice questions on Voronoi diagrams.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/i3sierv564gkw4hamzyvk/MAI-2.18-VORONOI-DIAGRAM.pdf?rlkey=o5eivvsj6v3ypvo3qscekfyf7&dl=0"
+  },
+  {
+    title: "Financial Applications",
+    category: "Functions",
+    subtopic: "2B. Modelling with Functions",
+    type: "Exercises",
+    description: "Practice questions on financial applications.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/kzrn6xxyz9633dmmtpzib/MAI-2.19-FINANCIAL-APPLICATIONS.pdf?rlkey=2rejd6ene34qyhcy8n017t5pt&dl=0"
+  },
+
+  // ---------- GEOMETRY AND TRIGONOMETRY ----------
+
+  // 3A. Trigonometry
+
+  {
+    title: "Trigonometry",
+    category: "Geometry and Trigonometry",
+    subtopic: "3A. Trigonometry",
+    type: "Notes",
+    description: "Study notes covering trigonometry.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/pavnbq8lmn481rpqgx8oj/Topic-3A.-Trigonometry.pdf?rlkey=i1qztbjqxoibf428ezwna5pai&dl=0"
+  },
+  {
+    title: "3D Geometry – Triangles",
+    category: "Geometry and Trigonometry",
+    subtopic: "3A. Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on 3D geometry and triangles.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/tvf4d3o7tixeez4qdafex/MAI-3.1-3.4-3D-GEOMETRY-TRIANGLES.pdf?rlkey=iqvivlsesvp2zkev5o3c7k3m1&dl=0"
+  },
+  {
+    title: "Arcs and Sectors",
+    category: "Geometry and Trigonometry",
+    subtopic: "3A. Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on arcs and sectors.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/gy8x2uzj47xym053eqmzf/MAI-3.5-ARCS-AND-SECTORS.pdf?rlkey=oqlxf1ie5caegzvxnf3v27dwq&dl=0"
+  },
+  {
+    title: "Trig Circle – Radians – Triangles-II",
+    category: "Geometry and Trigonometry",
+    subtopic: "3A. Trigonometry",
+    type: "Exercises",
+    description: "HL practice questions on the trigonometric circle, radians and triangles.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/zueyam590a8eiobuuv555/MAI-3.6-3.7-TRIGONOMETRIC-CIRCLE-RADIANS-TRIANGLES-II.pdf?rlkey=6h45gvdv75pkvqkhe5z32ys1v&dl=0"
+  },
+  {
+    title: "Trigonometric Functions",
+    category: "Geometry and Trigonometry",
+    subtopic: "3A. Trigonometry",
+    type: "Exercises",
+    description: "HL practice questions on trigonometric functions.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/tj8ovodu34jzqhp12ac5o/MAI-3.8-TRIGONOMETRIC-FUNCTIONS.pdf?rlkey=r4u7n4mv8pfre5iu2qep7i86r&dl=0"
+  },
+
+  // 3B. Vectors – Graph Theory (HL)
+
+  {
+    title: "Vectors – Graph Theory",
+    category: "Geometry and Trigonometry",
+    subtopic: "3B. Vectors – Graph Theory (HL)",
+    type: "Notes",
+    description: "Study notes covering vectors and graph theory.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/dpz98s0v2n1dr66gajay1/Topic-3B.-Vectors-Graph-theory.pdf?rlkey=ykwkq66tmsxbd98rei4gpvg7p&dl=0"
+  },
+  {
+    title: "Vectors – Dot Product",
+    category: "Geometry and Trigonometry",
+    subtopic: "3B. Vectors – Graph Theory (HL)",
+    type: "Exercises",
+    description: "HL practice questions on vectors and the dot product.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/l0ybply9c3eyyotjffbva/MAI-3.9-3.11-VECTORS-DOT-PRODUCT.pdf?rlkey=2p1sff6jqhurap7hpiflgl8ol&dl=0"
+  },
+  {
+    title: "Equation of Lines",
+    category: "Geometry and Trigonometry",
+    subtopic: "3B. Vectors – Graph Theory (HL)",
+    type: "Exercises",
+    description: "HL practice questions on equations of lines.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/a1jmmq6vzm5yke2sgvh2p/MAI-3.12-3.13-EQUATIONS-OF-LINES.pdf?rlkey=pryl538rva4n7juj77obqo8jf&dl=0"
+  },
+  {
+    title: "Cross Product",
+    category: "Geometry and Trigonometry",
+    subtopic: "3B. Vectors – Graph Theory (HL)",
+    type: "Exercises",
+    description: "HL practice questions on the cross product.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/zgcrf76j0fpfpmopsebmh/MAI-3.14-CROSS-PRODUCT.pdf?rlkey=kjm4pp4lv82xjyfxsirne4jhn&dl=0"
+  },
+  {
+    title: "Kinematics (With Vectors)",
+    category: "Geometry and Trigonometry",
+    subtopic: "3B. Vectors – Graph Theory (HL)",
+    type: "Exercises",
+    description: "HL practice questions on kinematics with vectors.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/5v1ubeg08lh12ekbpom6u/MAI-3.15-VECTORS-AND-KINEMATICS.pdf?rlkey=xhiomk0v8fhl45e7507uxepsn&dl=0"
+  },
+
+  // ---------- STATISTICS AND PROBABILITY ----------
+
+  // 4A. Descriptive Statistics – Probability
+
+  {
+    title: "Descriptive Statistics – Probability",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Notes",
+    description: "Study notes covering descriptive statistics and probability.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/hfgsxnhh3160pi26t6u66/Topic-4A.-Descriptive-Statistics-Probability.pdf?rlkey=tdmiqdk6kjoww2rxzfnf1qf45&dl=0"
+  },
+  {
+    title: "Descriptive Statistics",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on descriptive statistics.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/erb6g0h0lmhhl7olxqrrh/MAI-4.1-4.3-DESCRIPTIVE-STATISTICS.pdf?rlkey=em8autfi1muql9qtxggv86g6&dl=0"
+  },
+  {
+    title: "Linear Regression",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on linear regression.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/twu4cpudlgy2k7ebwhmy7/MAI-4.4-LINEAR-REGRESSION.pdf?rlkey=35gcmggsm8ns5mwzhlgc0dz86&dl=0"
+  },
+  {
+    title: "Probability I (Venn – Tables)",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on probability using Venn diagrams and tables.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/06m9pc3io8u3akjewtx2t/MAI-4.5-4.7-PROBABILITY-I-VENN-DIAGRAMS-TABLES.pdf?rlkey=whpf6td7bsirzu210wwioshko&dl=0"
+  },
+  {
+    title: "Probability II (Tree Diagrams)",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on probability using tree diagrams.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/4nxhxz806njs37wlj7lfx/MAI-4.8-PROBABILITY-II-TREE-DIAGRAMS.pdf?rlkey=iuwbfo4b52w2744rf9lpityfr&dl=0"
+  },
+  {
+    title: "Discrete Distributions",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on discrete distributions.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/8t2v7xvol1kn2ffocoxef/MAI-4.9-DISCRETE-DISTRIBUTIONS.pdf?rlkey=euciwm2y51f1fww0hctz4xqqs&dl=0"
+  },
+  {
+    title: "Binomial Distribution",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on the binomial distribution.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/p9mbe35qkvg7pa9zfcmsc/MAI-4.10-BINOMIAL-DISTRIBUTION.pdf?rlkey=payefejfmb7ht71jcm71ikhrg&dl=0"
+  },
+  {
+    title: "Normal Distribution",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "Practice questions on the normal distribution.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/w5ph7lfpm6xn5bmkhv3ly/MAI-4.11-NORMAL-DISTRIBUTION.pdf?rlkey=2vtpcoaghbiy2m0ql2loc5gva&dl=0"
+  },
+  {
+    title: "Poisson Distribution",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "HL practice questions on the Poisson distribution.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/3vi48mnzpbsdeg51vf5ab/MAI-4.12-POISSON-DISTRIBUTION.pdf?rlkey=ofkjuuj3egcrwmkq5fngh63qy&dl=0"
+  },
+  {
+    title: "Expectation Algebra – CLT",
+    category: "Statistics and Probability",
+    subtopic: "4A. Descriptive Statistics – Probability",
+    type: "Exercises",
+    description: "HL practice questions on expectation algebra and the central limit theorem.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/d4vl2v4k3jxygzmyb4ymr/MAI-4.13-4.14-EXPECTATION-ALGEBRA-CLT.pdf?rlkey=6qu49dadtrpz05ehu17u6yeab&dl=0"
+  },
+
+  // 4B. Inferential Statistics
+
+  {
+    title: "Inferential Statistics",
+    category: "Statistics and Probability",
+    subtopic: "4B. Inferential Statistics",
+    type: "Notes",
+    description: "Study notes covering inferential statistics.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/6br05wknlrdpzjl46bbso/Topic-4B.-Inferential-Statistics.pdf?rlkey=07qpiztb4k92ewlxjekbk4r61&dl=0"
+  },
+  {
+    title: "Hypothesis Test for Two Means",
+    category: "Statistics and Probability",
+    subtopic: "4B. Inferential Statistics",
+    type: "Exercises",
+    description: "Practice questions on hypothesis testing for two means.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/vspxua9fltfhlwbazxaaa/MAI-4.16-4.17-HYPOTHESIS-TEST-FOR-TWO-MEANS.pdf?rlkey=6jgypu5slfu9zv0cs8r9ujawe&dl=0"
+  },
+  {
+    title: "Chi-Square Tests",
+    category: "Statistics and Probability",
+    subtopic: "4B. Inferential Statistics",
+    type: "Exercises",
+    description: "Practice questions on chi-square tests.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/yzswpto7leotrhwv51e7s/MAI-4.18-4.19-CHI-SQUARE-TESTS.pdf?rlkey=8cqhk6ys3o8gmspsz25k9j7r2&dl=0"
+  },
+  {
+    title: "Confidence Interval – Hypothesis Test for µ",
+    category: "Statistics and Probability",
+    subtopic: "4B. Inferential Statistics",
+    type: "Exercises",
+    description: "HL practice questions on confidence intervals and hypothesis testing for the population mean.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/0l7p5b5vtjqgn6wenvh2d/MAI-4.20-4.22-CONFIDENCE-INTERVAL-HYPOTHESIS-TEST-FOR.pdf?rlkey=gjd8rpqovcd4k6mg0i2qq42gx&dl=0"
+  },
+  {
+    title: "Hypothesis Test for λ, p and ρ",
+    category: "Statistics and Probability",
+    subtopic: "4B. Inferential Statistics",
+    type: "Exercises",
+    description: "HL practice questions on hypothesis testing for λ, p and ρ.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/3hcniwh52h9hoiukh6ral/MAI-4.23-4.25-HYPOTHESIS-TEST-FOR-p-AND.pdf?rlkey=g5ubgo33vad51519q4uc32qcf&dl=0"
+  },
+  {
+    title: "Critical Region – Type I-II Errors",
+    category: "Statistics and Probability",
+    subtopic: "4B. Inferential Statistics",
+    type: "Exercises",
+    description: "HL practice questions on critical regions and Type I and Type II errors.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/14igm81rki3uteweay4js/MAI-4.26-CRITICAL-REGION-TYPE-I-II-ERRORS.pdf?rlkey=enqewijl3lz6f9gkfdld0vcxa&dl=0"
+  },
+
+  // ---------- CALCULUS ----------
+
+  // 5A. Differentiation
+
+  {
+    title: "5A. Differentiation",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Notes",
+    description: "Study notes covering differentiation.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/yw5xgh1gq57fqkfc3qxn5/Topic-5A.-Differentiation.pdf?rlkey=j45vfsb55tb44qhpjdp1ag4sl&dl=0"
+  },
+  {
+    title: "The Concept of the Limit",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "Practice questions on the concept of limits.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/jpj23hqr3yx5eftbq9qkj/MAI-5.1-THE-CONCEPT-OF-THE-LIMIT.pdf?rlkey=6hftmaup4lx64nztpkybarsw6&dl=0"
+  },
+  {
+    title: "Basic Derivatives – Tangent/Normal",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "Practice questions on basic derivatives, tangent lines and normal lines.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/c9494hx3dsz58zt4nvpss/MAI-5.2-5.3-BASIC-DERIVATIVES-TANGENT-AND-NORMAL.pdf?rlkey=qa1hhrz6cu35behb5a841ax2i&dl=0"
+  },
+  {
+    title: "Monotony – Max – Min",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "Practice questions on monotonicity, maxima and minima.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/2sk6dml3h0f7fbxykv5ei/MAI-5.4-MONOTONY-MAX-MIN.pdf?rlkey=qsb3eytne4lqpp03sh6kao3ab&dl=0"
+  },
+  {
+    title: "Optimization",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "Practice questions on optimization.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/u9t2upbb2x3uq4ctf6yhj/MAI-5.5-OPTIMIZATION.pdf?rlkey=ahrbtyvhhew9vedxh6gbodbg5&dl=0"
+  },
+  {
+    title: "Rules of Differentiation",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on the rules of differentiation.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/i9c6877q9zaer8ibnyt0l/MAI-5.6-5.7-RULES-OF-DIFFERENTIATION.pdf?rlkey=qtj5ibigteomf58xvbkxmhm0z&dl=0"
+  },
+  {
+    title: "Monotony – Concavity – Optimization",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on monotonicity, concavity and optimization.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/1h7ity1y0jb1n1aflv2lw/MAI-5.8-MONOTONY-CONCAVITY-OPTIMIZATION.pdf?rlkey=14tcebj1b9th6yqhbck7iw9m1&dl=0"
+  },
+  {
+    title: "Related Rates",
+    category: "Calculus",
+    subtopic: "5A. Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on related rates.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/tonscuemj6nmwv7a3fsh7/MAI-5.9-RELATED-RATES.pdf?rlkey=3l09rcej9eby8oh7527qrq0sj&dl=0"
+  },
+
+  // 5B. Integration
+
+  {
+    title: "Integration",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Notes",
+    description: "Study notes covering integration.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/ir0ov27ui33ope9lacj3u/Topic-5B.-Integration.pdf?rlkey=epvpcdzeabdvse59oowb0yw6c&dl=0"
+  },
+  {
+    title: "Basic Integrals – Areas",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Exercises",
+    description: "Practice questions on basic integrals and areas.",
+    level: "DP · AI",
+    course: "Math AI",
+    url: "https://www.dropbox.com/scl/fi/kn9q3oxp1xaoq7vcndfeq/MAI-5.10-5.13-BASIC-INTEGRALS-AREAS.pdf?rlkey=la4o9ekzvmoov7hhakd1c1tff&dl=0"
+  },
+  {
+    title: "More Integrals – Substitution",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Exercises",
+    description: "HL practice questions on further integration and substitution.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/sp7smhjsbtsda2bqyuio9/MAI-5.14-5.15-MORE-INTEGRALS-SUBSTITUTION.pdf?rlkey=rbo91886juv1ov4j09eq07aqx&dl=0"
+  },
+  {
+    title: "Areas and Volumes",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Exercises",
+    description: "HL practice questions on areas and volumes.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/rfi61511jp6ovtjqcp07i/MAI-5.16-AREAS-AND-VOLUMES.pdf?rlkey=rbz3h8wc2ezv1lul3mkvzep87&dl=0"
+  },
+  {
+    title: "Kinematics (With Calculus)",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Exercises",
+    description: "HL practice questions on kinematics using calculus.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/z6y5xgh0w0mke0mz8btly/MAI-5.17-KINEMATICS.pdf?rlkey=zdx8jwmaw51uu3872720rbruj&dl=0"
+  },
+  {
+    title: "Differential Equations",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Exercises",
+    description: "HL practice questions on differential equations.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/vjoegrucr1tyhn6cxsr09/MAI-5.18-5.19-DIFFERENTIAL-EQUATIONS.pdf?rlkey=jt0ruvbpyr2d0g6mk1bq98tz9&dl=0"
+  },
+  {
+    title: "Coupled Differential Equations",
+    category: "Calculus",
+    subtopic: "5B. Integration",
+    type: "Exercises",
+    description: "HL practice questions on coupled differential equations.",
+    level: "DP · AI",
+    course: "Math AI",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/3n1p997ipl7yr0ne893v7/MAI-5.20-5.21-COUPLED-DIFFERENTIAL-EQUATIONS.pdf?rlkey=f6l167vxdsquw5l8fk8a3m0y8&dl=0"
+  },
+  
+  // ==================== MATH AA RESOURCES ====================
+
+  // ---------- NUMBER AND ALGEBRA ----------
+
+  // Notes
+
+  {
+    title: "Number and Algebra",
+    category: "Number and Algebra",
+    type: "Notes",
+    description: "Study notes covering Number and Algebra.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/4mdtf0bilip57eqvbnpch/Topic-1.-Number-and-Algebra.pdf?rlkey=hcr30v45iei31y5x7q8nrm1nk&dl=0"
+  },
+
+  // Exercises — Algebra
+
+  {
+    title: "Numbers – Rounding",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "Practice questions on numbers and rounding.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/dy52tabqg04wpc912wdss/Math-AA-1.1-NUMBERS-ROUNDING.pdf?rlkey=30asdix5cwjyu08cbebma93h3&dl=0"
+  },
+  {
+    title: "Arithmetic Sequences",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "Practice questions on arithmetic sequences.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/f2d4foxow58h0n1ernuj0/Math-AA-1.2-1.3-ARITHMETIC-SEQUENCES.pdf?rlkey=l9lzrioz1gtp7zkbesaj6jqt9&dl=0"
+  },
+  {
+    title: "Geometric Sequences",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "Practice questions on geometric sequences.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/gv9a8suqy15zmbu9kv48f/Math-AA-1.4-GEOMETRIC-SEQUENCES.pdf?rlkey=wocvuofgcxrku935tf7oq32lf&dl=0"
+  },
+  {
+    title: "Percentage Change – Financial Applications",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "Practice questions on percentage change and financial applications.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/k8lzzmfqix0ptu0c37h8u/Math-AA-1.5-PERCENTAGE-CHANGE-FINANCIAL-APPLICATIONS.pdf?rlkey=mxjyk1cxd529a212ff2akpoke&dl=0"
+  },
+  {
+    title: "Binomial Theorem",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "Practice questions on the binomial theorem.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/326688utow5ir8x9dq2r9/Math-AA-1.6-BINOMIAL-THEOREM.pdf?rlkey=sigq3xkri8syn7rq3ddroz0as&dl=0"
+  },
+  {
+    title: "Deductive Proof",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "Practice questions on deductive proof.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/hlp8bjvpds78qr752kb31/Math-AA-1.7-DEDUCTIVE-PROOF.pdf?rlkey=0st8znvkfqakrnk6yeofr0129&dl=0"
+  },
+  {
+    title: "Methods of Proof",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "HL practice questions on methods of proof.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/nrwgtbjasrfgfcftsmv0f/Math-AA-1.8-METHODS-OF-PROOF.pdf?rlkey=adumtwlzcgym4rph7l5zavesw&dl=0"
+  },
+  {
+    title: "Mathematical Induction",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "HL practice questions on mathematical induction.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/qziub0fch7vbiknni5qu4/Math-AA-1.9-MATHEMATICAL-INDUCTION.pdf?rlkey=sxvogvjm5xb77mgljpmwlqqax&dl=0"
+  },
+  {
+    title: "Systems of Linear Equations",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Algebra",
+    type: "Exercises",
+    description: "HL practice questions on systems of linear equations.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/ym9143dnhsq2fc9f4t7kv/Math-AA-1.10-SYSTEMS-OF-LINEAR-EQUATIONS.pdf?rlkey=wijj4s3j3z4d64sexem9ijeou&dl=0"
+  },
+
+  // Exercises — Complex Numbers
+
+  {
+    title: "Complex Numbers (Cartesian Form)",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Complex Numbers",
+    type: "Exercises",
+    description: "HL practice questions on complex numbers in Cartesian form.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/x738t8jg3ajxopdvptfmd/Math-AA-1.11-1.12-COMPLEX-NUMBERS-CARTESIAN-FORM.pdf?rlkey=2ghei8ze7hgncf6xtkhkvbpjf&dl=0"
+  },
+  {
+    title: "Complex Numbers (Polar Form)",
+    category: "Number and Algebra",
+    exerciseSubtopic: "Complex Numbers",
+    type: "Exercises",
+    description: "HL practice questions on complex numbers in polar form.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/3hxlthhiz6cjpu1vyq9m1/Math-AA-1.13-1.15-COMPLEX-NUMBERS-POLAR-FORM.pdf?rlkey=15xgp73aobh8k4sj7elecgiqh&dl=0"
+  },
+  
+  // ---------- FUNCTIONS ----------
+
+  // Notes
+
+  {
+    title: "Functions",
+    category: "Functions",
+    type: "Notes",
+    description: "Study notes covering functions.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/w7etpou6xue9isw9cd7cw/Topic-2.-Functions.pdf?rlkey=lemvaxrk4x3euzidst3sp0d5f&dl=0"
+  },
+
+  // Exercises — Lines and Quadratics
+
+  {
+    title: "Lines",
+    category: "Functions",
+    exerciseSubtopic: "Lines and Quadratics",
+    type: "Exercises",
+    description: "Practice questions on linear functions.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/drmh4xtbmp9k2mmq4wk30/Math-AA-2.1-LINES.pdf?rlkey=a86qfc7pelmu6fsujn1ymz55o&dl=0"
+  },
+  {
+    title: "Quadratics",
+    category: "Functions",
+    exerciseSubtopic: "Lines and Quadratics",
+    type: "Exercises",
+    description: "Practice questions on quadratic functions.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/5323zwjhwtpnpcpgli6c0/Math-AA-2.2-QUADRATICS.pdf?rlkey=ye5o891oag16k2cblu5pc5ff0&dl=0"
+  },
+
+  // Exercises — Functions
+
+  {
+    title: "Functions – Domain – Range – Graph",
+    category: "Functions",
+    exerciseSubtopic: "Functions",
+    type: "Exercises",
+    description: "Practice questions on functions, domains, ranges and graphs.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/18j1p1q5f35xexn9v3rr5/Math-AA-2.3-FUNCTIONS-DOMAIN-RANGE-GRAPH.pdf?rlkey=a5sx9r7utos494hp2kcebvt0k&dl=0"
+  },
+  {
+    title: "Composition – Inverse Function",
+    category: "Functions",
+    exerciseSubtopic: "Functions",
+    type: "Exercises",
+    description: "Practice questions on composite and inverse functions.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/ucu2rpcf0v8efnem6eaxd/Math-AA-2.4-2.5-COMPOSITION-INVERSE-FUNCTION.pdf?rlkey=np4fp1wue3lt8b9jpqyq62wc1&dl=0"
+  },
+  {
+    title: "Transformations",
+    category: "Functions",
+    exerciseSubtopic: "Functions",
+    type: "Exercises",
+    description: "Practice questions on function transformations.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/nxank1tjo8uns5smp2r7z/Math-AA-2.6-TRANSFORMATIONS.pdf?rlkey=xk1u5krzb226hprmkkrq3hkjz&dl=0"
+  },
+  {
+    title: "Asymptotes",
+    category: "Functions",
+    exerciseSubtopic: "Functions",
+    type: "Exercises",
+    description: "Practice questions on asymptotes.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/xr65uga7axv5rihc66f2u/Math-AA-2.7-ASYMPTOTES.pdf?rlkey=maao1xrnmn7otycujc649a818&dl=0"
+  },
+
+  // Exercises — Exponents and Logarithms
+
+  {
+    title: "Exponents",
+    category: "Functions",
+    exerciseSubtopic: "Exponents and Logarithms",
+    type: "Exercises",
+    description: "Practice questions on exponents.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/38j7yn43lt3qd3t1np510/Math-AA-2.8-EXPONENTS.pdf?rlkey=kcwgsgsqd8s6n7c6urydfiv09&dl=0"
+  },
+  {
+    title: "Logarithms",
+    category: "Functions",
+    exerciseSubtopic: "Exponents and Logarithms",
+    type: "Exercises",
+    description: "Practice questions on logarithms.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/rhrwobn6lhjk3vra4md39/Math-AA-2.9-LOGARITHMS.pdf?rlkey=rktx48t12662416ivllyke5gp&dl=0"
+  },
+  {
+    title: "Exponential Equations",
+    category: "Functions",
+    exerciseSubtopic: "Exponents and Logarithms",
+    type: "Exercises",
+    description: "Practice questions on exponential equations.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/vut416cdm00b0xuzaj4tb/Math-AA-2.10-EXPONENTIAL-EQUATIONS.pdf?rlkey=7diao1i90v9i720xnkgepr82e&dl=0"
+  },
+
+  // Exercises — Polynomials, Rational Functions and Inequalities
+
+  {
+    title: "Polynomials",
+    category: "Functions",
+    exerciseSubtopic: "Polynomials – Rational Functions – Inequalities",
+    type: "Exercises",
+    description: "HL practice questions on polynomials.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/90az0q6256du9nu7pe09k/Math-AA-2.11-2.12-POLYNOMIALS.pdf?rlkey=buifchna7s56yz662qvkds33u&dl=0"
+  },
+  {
+    title: "Rational Functions – Inequalities",
+    category: "Functions",
+    exerciseSubtopic: "Polynomials – Rational Functions – Inequalities",
+    type: "Exercises",
+    description: "HL practice questions on rational functions and inequalities.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/adx1ecywc4z9ls05jzmc2/Math-AA-2.13-2.14-RATIONAL-FUNCTIONS-INEQUALITIES.pdf?rlkey=bwn73c5alzfctzffy4rq6bezc&dl=0"
+  },
+  {
+    title: "Modulus Equations and Inequalities",
+    category: "Functions",
+    exerciseSubtopic: "Polynomials – Rational Functions – Inequalities",
+    type: "Exercises",
+    description: "HL practice questions on modulus equations and inequalities.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/2dhxry065dftqwk4djc5i/Math-AA-2.15-MODULUS-EQUATIONS-AND-INEQUALITIES.pdf?rlkey=3k1q0987qh7tin5pbm184f1aa&dl=0"
+  },
+  {
+    title: "Symmetries – More Transformations",
+    category: "Functions",
+    exerciseSubtopic: "Polynomials – Rational Functions – Inequalities",
+    type: "Exercises",
+    description: "HL practice questions on symmetries and further transformations.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/edl2a8gwva7yk09sh38tt/Math-AA-2.16-SYMMETRIES-MORE-TRANSFORMATIONS.pdf?rlkey=mvrbcef184du3v06ygasqywzc&dl=0"
+  },
+  
+  // ---------- GEOMETRY AND TRIGONOMETRY ----------
+
+  // Notes
+
+  {
+    title: "Geometry and Trigonometry",
+    category: "Geometry and Trigonometry",
+    type: "Notes",
+    description: "Study notes covering geometry and trigonometry.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/0qcki8bk1idpdm3soyl2s/Topic-3.-Geometry-and-Trigonometry.pdf?rlkey=j4qqlfwdy77dihk2ngvm2p17o&dl=0"
+  },
+
+  // Exercises — Trigonometry
+
+  {
+    title: "3D Geometry – Triangles",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on 3D geometry and triangles.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/n35mv40yqkgdc0ctny750/Math-AA-3.1-3.3-3D-GEOMETRY-TRIANGLES.pdf?rlkey=e74hytq80d6k618w5vau2fcoh&dl=0"
+  },
+  {
+    title: "Arcs and Sectors",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on arcs and sectors.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/nyf5qvpt1p2s06j1npzam/Math-AA-3.4-ARCS-AND-SECTORS.pdf?rlkey=c1iten14c3757kf6mzvlfgsk1&dl=0"
+  },
+  {
+    title: "Sine, Cosine, Tangent on the Unit Circle – Identities",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on trigonometric ratios, the unit circle and identities.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/j3no8xtsuh4ndiywjf7y7/Math-AA-3.5-SIN-COS-TAN-ON-THE-UNIT-CIRCLE-IDENTITIES.pdf?rlkey=gk798rhcsiwfd48e9tfa9o47j&dl=0"
+  },
+  {
+    title: "Trigonometric Equations",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on trigonometric equations.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/3a0xtfmiyy8gd15mer565/Math-AA-3.6-TRIGONOMETRIC-EQUATIONS.pdf?rlkey=d1fiyd8vb6whvp9cyq7ol7163&dl=0"
+  },
+  {
+    title: "Trigonometric Functions",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "Practice questions on trigonometric functions.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/80um25beum26g8pmpzofp/Math-AA-3.7-TRIGONOMETRIC-FUNCTIONS.pdf?rlkey=4th5xtuaa5yh4vtt5b8bjgq3o&dl=0"
+  },
+  {
+    title: "Further Trigonometric Identities – Equations",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "HL practice questions on further trigonometric identities and equations.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/55w5dssmrk5wmqhl20tp5/Math-AA-3.8-FURTHER-TRIGONOMETRIC-IDENTITIES-AND-EQUATIONS.pdf?rlkey=b0n9lyimyab1g4bzvej4s2s7s&dl=0"
+  },
+  {
+    title: "Further Trigonometric Functions",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Trigonometry",
+    type: "Exercises",
+    description: "HL practice questions on further trigonometric functions.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/b3w5g4swl64hdovvnrul3/Math-AA-3.9-FURTHER-TRIGONOMETRIC-FUNCTIONS.pdf?rlkey=jjgi0t4kzyapwri9omorp1fb0&dl=0"
+  },
+
+  // Exercises — Vectors
+
+  {
+    title: "Basic Algebra of Vectors",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Vectors",
+    type: "Exercises",
+    description: "HL practice questions on the basic algebra of vectors.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/x9n64agoupajqquuuuwzl/Math-AA-3.10-3.12-BASIC-ALGEBRA-OF-VECTORS.pdf?rlkey=legzeqsdy0v3hx1s8uub25a0n&dl=0"
+  },
+  {
+    title: "Vector Equations of a Line",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Vectors",
+    type: "Exercises",
+    description: "HL practice questions on vector equations of a line.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/v1u5y43lsk4cp67fcs841/Math-AA-3.13-3.14-VECTOR-EQUATION-OF-A-LINE.pdf?rlkey=gy9a0qbav5g0ag9akr7dk93gf&dl=0"
+  },
+  {
+    title: "Vectors in Kinematics",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Vectors",
+    type: "Exercises",
+    description: "HL practice questions on vectors in kinematics.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/ipkrsaf8fxf3bd9jgyuxm/Math-AA-3.15-VECTORS-IN-KINEMATICS.pdf?rlkey=l9kaz30g2msac8ocsataxdqsp&dl=0"
+  },
+  {
+    title: "Cross Product",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Vectors",
+    type: "Exercises",
+    description: "HL practice questions on the cross product of vectors.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/7z0byt7aqd7ioeciavpfp/Math-AA-3.16-CROSS-PRODUCT.pdf?rlkey=j5fjscvofpjotyuvhi2cweigg&dl=0"
+  },
+  {
+    title: "Planes",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Vectors",
+    type: "Exercises",
+    description: "HL practice questions on planes in three-dimensional space.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/qr3l0uw9afxiybs4py1ck/Math-AA-3.17-PLANES.pdf?rlkey=ayo93z51bfp2jhi0rndkpwdgu&dl=0"
+  },
+  {
+    title: "Intersections (Lines and Planes) – Distances",
+    category: "Geometry and Trigonometry",
+    exerciseSubtopic: "Vectors",
+    type: "Exercises",
+    description: "HL practice questions on intersections and distances involving lines and planes.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/rhasnxq8oq8utjcb0z0af/Math-AA-3.18-3.19-INTERSECTIONS-AMONG-LINES-PLANES-DISTANCES.pdf?rlkey=joz7uaxbhhgwo66fzs5pstn8m&dl=0"
+  },
+
+  // ---------- STATISTICS AND PROBABILITY ----------
+
+  // Notes
+
+  {
+    title: "Statistics and Probability",
+    category: "Statistics and Probability",
+    type: "Notes",
+    description: "Study notes covering statistics and probability.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/k12tat2y8wvyypbvpss6o/Topic-4.-Statistics-and-Probability.pdf?rlkey=1ccfoa0jofce9pto5wc23g617&dl=0"
+  },
+
+  // Exercises — Statistics
+
+  {
+    title: "Statistics – Basic Concepts",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Statistics",
+    type: "Exercises",
+    description: "Practice questions on the basic concepts of statistics.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/un68ho5q6qrt4z0nh4ugx/Math-AA-4.1-4.3-STATISTICS-BASIC-CONCEPTS.pdf?rlkey=d6dmj212s97dkhxk56a1bqy3p&dl=0"
+  },
+  {
+    title: "Statistics – Only for HL",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Statistics",
+    type: "Exercises",
+    description: "HL practice questions on statistics.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/g8oezmsqokhrbuywd84xw/Math-AA-HL-4.1-4.3-STATISTICS-BASIC-CONCEPTS.pdf?rlkey=ckkjjengyj45b6h74x2tz1ud2&dl=0"
+  },
+  {
+    title: "Linear Regression",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Statistics",
+    type: "Exercises",
+    description: "Practice questions on linear regression.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/n1l3mh0qnyy5q52oh2rft/Math-AA-4.4-LINEAR-REGRESSION.pdf?rlkey=sirahi59f5bat2gtyrvluvmcm&dl=0"
+  },
+
+  // Exercises — Probability
+
+  {
+    title: "Probability I (Venn Diagrams – Tables)",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Probability",
+    type: "Exercises",
+    description: "Practice questions on probability using Venn diagrams and tables.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/0bzaq7wlt46pbjkhnkbp5/Math-AA-4.5-4.7-PROBABILITY-I-VENN-DIAGRAMS-TABLES.pdf?rlkey=m2sxx9rlp7xkyw95nvdi58jrc&dl=0"
+  },
+  {
+    title: "Probability II (Tree Diagrams)",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Probability",
+    type: "Exercises",
+    description: "Practice questions on probability using tree diagrams.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/v689ahdtvhyp4yu9rp65u/Math-AA-4.8-PROBABILITY-II-TREE-DIAGRAMS.pdf?rlkey=wznn25ewac57ub1s4ierg150w&dl=0"
+  },
+
+  // Exercises — Distributions
+
+  {
+    title: "Discrete Distributions in General",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Distributions",
+    type: "Exercises",
+    description: "Practice questions on general discrete distributions.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/0w8vfslpz52kp1foq729c/Math-AA-4.9-DISCRETE-DISTRIBUTIONS-IN-GENERAL.pdf?rlkey=uppro0vutt7ay6ixlpx3a2k0n&dl=0"
+  },
+  {
+    title: "Discrete Distributions in General – Only for HL",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Distributions",
+    type: "Exercises",
+    description: "HL practice questions on discrete distributions.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/c54ovn35uwhxae4cgy34w/Math-AA-HL-4.9-DISCRETE-DISTRIBUTIONS-IN-GENERAL.pdf?rlkey=zx0wuyfuwtdc3k4t77i7hrvpy&dl=0"
+  },
+  {
+    title: "Binomial Distribution",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Distributions",
+    type: "Exercises",
+    description: "Practice questions on the binomial distribution.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/wgey3zcdceuw4kpfaklw5/Math-AA-4.10-BINOMIAL-DISTRIBUTION.pdf?rlkey=bxmr812lgzksoe93pon0ov3is&dl=0"
+  },
+  {
+    title: "Normal Distribution",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Distributions",
+    type: "Exercises",
+    description: "Practice questions on the normal distribution.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/j8s6hk39eod0knjsxgjk2/Math-AA-4.11-NORMAL-DISTRIBUTION.pdf?rlkey=e9nprlu2613l55rvaewvumvc8&dl=0"
+  },
+  {
+    title: "Continuous Distributions in General",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Distributions",
+    type: "Exercises",
+    description: "HL practice questions on continuous distributions.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/0ejiq4hs9w8cn0daiu3bv/Math-AA-4.12-CONTINUOUS-DISTRIBUTIONS-IN-GENERAL.pdf?rlkey=1fmqaxmr5l5mgskfu4vm96dlf&dl=0"
+  },
+
+  // Exercises — Counting
+
+  {
+    title: "Counting and Probability",
+    category: "Statistics and Probability",
+    exerciseSubtopic: "Counting",
+    type: "Exercises",
+    description: "HL practice questions on counting and probability.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/9im1a4xzlrzm5kcwtdap7/Math-AA-4.13-COUNTING-AND-PROBABILITY.pdf?rlkey=81jfwjjxfmgz599kz9dct1viy&dl=0"
+  },
+
+  // ---------- CALCULUS ----------
+
+  // Notes
+
+  {
+    title: "Calculus",
+    category: "Calculus",
+    type: "Notes",
+    description: "Study notes covering calculus.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/x1xsuxauuppnphge9ystt/Topic-5.-Calculus.pdf?rlkey=m8und0ign57xe39y4dsg3t2ns&dl=0"
+  },
+
+  // Exercises — Differentiation
+
+  {
+    title: "The Concept of the Limit (Optional)",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Optional practice questions on the concept of limits.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/fgmft2kimcirkwyjp3w5j/Math-AA-5.1-THE-CONCEPT-OF-THE-LIMIT.pdf?rlkey=4p27rwlvh708gqp1nj5k13738&dl=0"
+  },
+  {
+    title: "Derivatives – Basic Rules",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Practice questions on basic differentiation rules.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/tl5bdjn23b34oezkbxa1r/Math-AA-5.2-DERIVATIVES-BASIC-RULES.pdf?rlkey=ir9y3ybvn4b6k55rrx7job6m9&dl=0"
+  },
+  {
+    title: "Chain Rule",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Practice questions on the chain rule.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/4cybtosb38t7ubmfm0ltp/Math-AA-5.3-CHAIN-RULE.pdf?rlkey=dkj0ul0mwaytb2c086l7a460x&dl=0"
+  },
+  {
+    title: "Tangent and Normal Lines",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Practice questions on tangent and normal lines.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/g8b6fd74a83t7po3abezl/Math-AA-5.4-TANGENT-AND-NORMAL-LINES.pdf?rlkey=4zhef7jffvo2n1wtbogi5y22m&dl=0"
+  },
+  {
+    title: "Monotony and Concavity",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Practice questions on monotonicity and concavity.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/sbfh5sg8yf8yeni260cku/Math-AA-5.5-5.6-MONOTONY-AND-CONCAVITY.pdf?rlkey=ftympuo0hefa6gjb6yy3gg92g&dl=0"
+  },
+  {
+    title: "The Graph of f′",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Practice questions on interpreting the graph of the derivative.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/7vje0cd6933mkev6ipcnq/Math-AA-5.7-THE-GRAPH-OF-f.pdf?rlkey=bc5ctsntohxfzcoa2yfbaa7xo&dl=0"
+  },
+  {
+    title: "Optimization",
+    category: "Calculus",
+    exerciseSubtopic: "Differentiation",
+    type: "Exercises",
+    description: "Practice questions on optimization.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/kunu797gowbn260kqxurl/Math-AA-5.8-OPTIMISATION.pdf?rlkey=wv7shkoho1k7kj31fy5q902el&dl=0"
+  },
+
+  // Exercises — Integration
+
+  {
+    title: "Indefinite Integrals",
+    category: "Calculus",
+    exerciseSubtopic: "Integration",
+    type: "Exercises",
+    description: "Practice questions on indefinite integration.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/mog6m4i8ai3z056ds7g6o/Math-AA-5.9-5.10-INDEFINITE-INTEGRALS.pdf?rlkey=8rjcl8ra3pt22c26f98dd4hg4&dl=0"
+  },
+  {
+    title: "Definite Integrals – Areas",
+    category: "Calculus",
+    exerciseSubtopic: "Integration",
+    type: "Exercises",
+    description: "Practice questions on definite integrals and areas.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "https://www.dropbox.com/scl/fi/rwep3v7hoi8zg71fttj6a/Math-AA-5.11-DEFINITE-INTEGRALS-AREAS.pdf?rlkey=256m2y5jm87ybjffm50auztjf&dl=0"
+  },
+
+  // Exercises — Kinematics
+
+  {
+    title: "Kinematics",
+    category: "Calculus",
+    exerciseSubtopic: "Kinematics",
+    type: "Exercises",
+    description: "Practice questions on kinematics using calculus.",
+    level: "DP · AA",
+    course: "Math AA",
+    url: "http://www.dropbox.com/scl/fi/c6efsikd0gnzjd541xgjs/Math-AA-5.12-KINEMATICS.pdf?rlkey=f4mzlb0j18stkavieaianv8vf&dl=0"
+  },
+
+  // Exercises — Further Differentiation
+
+  {
+    title: "More Derivatives",
+    category: "Calculus",
+    exerciseSubtopic: "Further Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on further differentiation.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/5hwrrunzk8rrav3k397er/Math-AA-5.13-MORE-DERIVATIVES.pdf?rlkey=b02ehxxzpr71qtzb295qwesnt&dl=0"
+  },
+  {
+    title: "Implicit Differentiation – More Kinematics",
+    category: "Calculus",
+    exerciseSubtopic: "Further Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on implicit differentiation and further kinematics.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/nufgctdv3aogizo9dubpg/Math-AA-5.14-IMPLICIT-DIFFERENTIATION-MORE-KINEMATICS.pdf?rlkey=nl64rkn2maqu2t3szhuajgfbx&dl=0"
+  },
+  {
+    title: "Related Rates",
+    category: "Calculus",
+    exerciseSubtopic: "Further Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on related rates.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/7npcniattzjirbqkvugt4/Math-AA-5.15-RELATED-RATES.pdf?rlkey=pmfh5si3qapeiq23uqwcc0ajh&dl=0"
+  },
+  {
+    title: "Limits – L'Hôpital – f′ from First Principles",
+    category: "Calculus",
+    exerciseSubtopic: "Further Differentiation",
+    type: "Exercises",
+    description: "HL practice questions on limits, L'Hôpital's rule and first-principles differentiation.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/bev0fq9pl4z7sz8ci77xj/Math-AA-5.16-5.17-LIMITS-L-H-PITAL-f-x-FROM-FIRST-PRINCIPLES.pdf?rlkey=7wu92tm1ce5499mrbhydtswtj&dl=0"
+  },
+
+  // Exercises — Further Integration
+
+  {
+    title: "More Integrals – Further Substitution",
+    category: "Calculus",
+    exerciseSubtopic: "Further Integration",
+    type: "Exercises",
+    description: "HL practice questions on further integration and substitution.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/tqr0i58f20ff6y9tf9rxp/Math-AA-5.18-5.19-MORE-INTEGRALS-FURTHER-SUBSTITUTION.pdf?rlkey=urka3nq90ens3bck2fjqwkzta&dl=0"
+  },
+  {
+    title: "Integration by Parts",
+    category: "Calculus",
+    exerciseSubtopic: "Further Integration",
+    type: "Exercises",
+    description: "HL practice questions on integration by parts.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/3e6wbtec9lhgu9lnh89gl/Math-AA-5.20-INTEGRATION-BY-PARTS.pdf?rlkey=cwkml9lxykpl39mt6cgo2heuj&dl=0"
+  },
+  {
+    title: "Further Areas and Volumes",
+    category: "Calculus",
+    exerciseSubtopic: "Further Integration",
+    type: "Exercises",
+    description: "HL practice questions on further applications of integration to areas and volumes.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/4ajkn1gef7ttrnlkh4poo/Math-AA-5.21-FURTHER-AREAS-AND-VOLUMES.pdf?rlkey=xlb5p14175gvexcd9i4mgaz6o&dl=0"
+  },
+  {
+    title: "Differential Equations",
+    category: "Calculus",
+    exerciseSubtopic: "Further Integration",
+    type: "Exercises",
+    description: "HL practice questions on differential equations.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/138by9qx7uzo0cyunxx5x/Math-AA-5.22-DIFFERENTIAL-EQUATIONS.pdf?rlkey=9515o4hj6ozaonf1nw4c5whlh&dl=0"
+  },
+
+  // Exercises — Maclaurin
+
+  {
+    title: "Maclaurin Series – Extension of Binomial Theorem",
+    category: "Calculus",
+    exerciseSubtopic: "Maclaurin",
+    type: "Exercises",
+    description: "HL practice questions on Maclaurin series and the extension of the binomial theorem.",
+    level: "DP · AA",
+    course: "Math AA",
+    difficulty: "HL",
+    url: "https://www.dropbox.com/scl/fi/m0o11qxja5wxu2619qh37/Math-AA-5.23-MACLAURIN-SERIES-EXTENSION-OF-BINOMIAL-THEOREM.pdf?rlkey=cq8uz3wdxuro2lsgwevbvu719&dl=0"
+  },
+];
+
+const selectedTopic = Astro.url.searchParams.get("topic") || "";
+const selectedCourse = Astro.url.searchParams.get("course") || "";
+console.log("Full URL:", Astro.url.href);
+console.log("Course parameter:", Astro.url.searchParams.get("course"));
+const selectedSubtopic = Astro.url.searchParams.get("subtopic") || "";
+
+// Filter resources by the selected course and topic
+const filteredResources = resources.filter((resource) => {
+  const matchesCourse =
+    !selectedCourse || resource.course === selectedCourse;
+
+  const matchesTopic =
+    !selectedTopic || resource.category === selectedTopic;
+
+  const matchesSubtopic =
+    !selectedSubtopic ||
+    resource.subtopic === selectedSubtopic ||
+    resource.exerciseSubtopic === selectedSubtopic;
+
+  return matchesCourse && matchesTopic && matchesSubtopic;
+});
+
+// Separate Notes and Exercises
+const notesResources = filteredResources.filter(
+  (resource) => resource.type === "Notes"
+);
+
+const exerciseResources = filteredResources.filter(
+  (resource) => resource.type === "Exercises"
+);
+
+// Create exercise groups for both courses
+const exerciseGroups = [
+  ...new Set(
+    exerciseResources.map((resource) =>
+      resource.course === "Math AA"
+        ? resource.exerciseSubtopic
+        : ""
+    )
+  ),
+]
+  .map((subtopic) => ({
+    subtopic,
+    resources: exerciseResources.filter((resource) =>
+      resource.course === "Math AA"
+        ? resource.exerciseSubtopic === subtopic
+        : !subtopic && resource.course === "Math AI"
+    ),
+  }));
+
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Browse mathematics learning resources by topic." />
+    <title>Resource Library | MATH/IB</title>
+  </head>
+
+  <body>
+    <header class="topbar">
+      <a class="logo" href="/">MATH<span>/IB</span></a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/resources/" aria-current="page">Resources</a>
+      </nav>
+    </header>
+
+    <div class="page-layout">
+      <aside class="sidebar">
+        <p class="eyebrow">RESOURCE LIBRARY</p>
+        <h2>Browse topics</h2>
+
+        {branches.map((branch, index) => (
+          <details open={branch.name === (Astro.url.searchParams.get("course") || "")}>
+            <summary>{branch.name}</summary>
+            <ul>
+              {branch.topics.map((topic) => {
+                const subtopics =
+                  detailedTopics[branch.name]?.[topic];
+
+                return (
+                  <li>
+                    {subtopics ? (
+                      <details open={Boolean(
+                        Astro.url.searchParams.get("course") === branch.name &&
+                        Astro.url.searchParams.get("topic") === topic &&
+                        detailedTopics[branch.name]?.[topic]?.includes(
+                          Astro.url.searchParams.get("subtopic") || ""
+                        )
+                      )}>
+                        <summary>{topic}</summary>
+                        <ul>
+                          {subtopics.map((subtopic) => (
+                            <li>
+                              <a
+                                href={`/resources/?course=${encodeURIComponent(branch.name)}&topic=${encodeURIComponent(topic)}&subtopic=${encodeURIComponent(subtopic)}`}
+                                aria-current={
+                                  Astro.url.searchParams.get("course") === branch.name &&
+                                  Astro.url.searchParams.get("topic") === topic &&
+                                  Astro.url.searchParams.get("subtopic") === subtopic
+                                    ? "page"
+                                    : undefined
+                                }
+                              >
+                                {subtopic}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    ) : (
+                      <a
+                        href={`/resources/?course=${encodeURIComponent(branch.name)}&topic=${encodeURIComponent(topic)}`}
+                        aria-current={
+                          Astro.url.searchParams.get("course") === branch.name &&
+                          Astro.url.searchParams.get("topic") === topic &&
+                          !Astro.url.searchParams.has("subtopic")
+                            ? "page"
+                            : undefined
+                        }
+                      >
+                        {topic}
+                      </a>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
+        ))}
+
+        <div class="extra-links">
+          <p class="eyebrow">EXPLORE MORE</p>
+          <a href="#general">General Resources ↗</a>
+          <a href="#ia-ee">IA / EE Resources ↗</a>
+          <a href="#beyond-ib">Beyond IB ↗</a>
+        </div>
+      </aside>
+
+      <main>
+        <section class="intro">
+          <p class="eyebrow">LEARN · PRACTISE · EXPLORE</p>
+          <h1>Your mathematics library.</h1>
+          <p>Find clear explanations, useful tools, and practice materials for every stage of your mathematical journey.</p>
+        </section>
+
+        <section id="resource-list">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">CURATED FOR STUDENTS</p>
+              <h2 id="resource-heading">Featured resources</h2>
+            </div>
+            <span class="count" id="resource-count">4 resources</span>
+          </div>
+
+          
+          {/* NOTES SECTION */}
+          {notesResources.length > 0 && (
+            <section class="resource-group">
+              <h3 class="resource-group-heading">Notes</h3>
+
+              <div class="resource-grid" id="notes-grid">
+                {notesResources.map((resource) => (
+                  <article
+                    class="resource-card"
+                    data-category={resource.category}
+                    data-course={resource.course}
+                    data-subtopic={resource.subtopic || ""}
+                  >
+                    <div class="card-meta">
+                      <div class="card-meta-left">
+                        <span class="resource-type notes-badge">
+                          {resource.type}
+                        </span>
+                        {resource.difficulty === "HL" && (
+                          <span class="hl-badge">HL</span>
+                        )}
+                      </div>
+                      <span>{resource.level}</span>
+                    </div>
+
+                    <h3>{resource.title}</h3>
+                    <p>{resource.description}</p>
+
+                    <div class="card-footer">
+                      <span>{resource.category}</span>
+                      <a href={resource.url} target="_blank">
+                        Explore ↗
+                      </a>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* EXERCISES SECTION */}
+          {exerciseResources.length > 0 && (
+            <section class="resource-group">
+              <h3 class="resource-group-heading">Exercises</h3>
+
+              {exerciseGroups.map((group) => (
+                <div class="exercise-group">
+                  {group.subtopic && (
+                    <h4 class="exercise-subtopic-heading">
+                      {group.subtopic}
+                    </h4>
+                  )}
+
+                  <div class="resource-grid">
+                    {group.resources.map((resource) => (
+                      <article
+                        class="resource-card"
+                        data-category={resource.category}
+                        data-course={resource.course}
+                        data-subtopic={resource.exerciseSubtopic || resource.subtopic || ""}
+                      >
+                        <div class="card-meta">
+                          <div class="card-meta-left">
+                            <span class="resource-type exercises-badge">
+                              {resource.type}
+                            </span>
+                            {resource.difficulty === "HL" && (
+                              <span class="hl-badge">HL</span>
+                            )}
+                          </div>
+                          <span>{resource.level}</span>
+                        </div>
+
+                        <h3>{resource.title}</h3>
+                        <p>{resource.description}</p>
+
+                        <div class="card-footer">
+                          <span>{resource.category}</span>
+                          <a href={resource.url} target="_blank">
+                            Explore ↗
+                          </a>
+                        </div>
+                      </article>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </section>
+          )}
+
+        </section>
+
+        <script>
+          const params = new URLSearchParams(window.location.search);
+          const selectedTopic = params.get("topic");
+          const selectedCourse = params.get("course");
+          const selectedSubtopic = params.get("subtopic");
+
+          document.querySelectorAll(".sidebar a").forEach((link) => {
+            const linkParams = new URLSearchParams(
+              new URL(link.href).search
+            );
+
+            const linkCourse = linkParams.get("course");
+            const linkTopic = linkParams.get("topic");
+            const linkSubtopic = linkParams.get("subtopic");
+
+            const isSelected =
+              linkCourse === selectedCourse &&
+              linkTopic === selectedTopic &&
+              (
+                linkSubtopic === selectedSubtopic ||
+                (linkSubtopic === null && selectedSubtopic === null)
+              );
+
+            if (isSelected) {
+              link.setAttribute("aria-current", "page");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+
+          const cards = document.querySelectorAll(".resource-card");
+          const count = document.querySelector("#resource-count");
+          const heading = document.querySelector("#resource-heading");
+
+          let visibleCount = 0;
+
+          cards.forEach((card) => {
+            const cardCategory = card.dataset.category;
+            const cardCourse = card.dataset.course;
+            const cardSubtopic = card.dataset.subtopic;
+
+            const matchesTopic =
+              !selectedTopic || cardCategory === selectedTopic;
+
+            const matchesCourse =
+              !selectedCourse || cardCourse === selectedCourse;
+
+            const matchesSubtopic =
+              !selectedSubtopic || cardSubtopic === selectedSubtopic;
+
+            const matches =
+              matchesTopic && matchesCourse && matchesSubtopic;
+
+            card.hidden = !matches;
+
+            if (matches) visibleCount++;
+          });
+
+          // Hide empty exercise groups
+          document.querySelectorAll(".exercise-group").forEach((group) => {
+            const visibleCards = group.querySelectorAll(
+              ".resource-card:not([hidden])"
+            );
+
+            group.hidden = visibleCards.length === 0;
+          });
+
+          // Hide the Exercises section if it has no visible groups
+          const exercisesSection = document.querySelector(
+            ".resource-group:has(.exercise-group)"
+          );
+
+          if (exercisesSection) {
+            const visibleGroups = exercisesSection.querySelectorAll(
+              ".exercise-group:not([hidden])"
+            );
+
+            exercisesSection.hidden = visibleGroups.length === 0;
+          }
+
+          if (selectedTopic && heading) {
+            heading.textContent = selectedTopic;
+          }
+
+          if (count) {
+            count.textContent = `${visibleCount} resources`;
+          }
+          
+          const courseSections = document.querySelectorAll(
+            ".sidebar > details"
+          );
+
+          courseSections.forEach((courseSection) => {
+            const courseName = courseSection
+              .querySelector(":scope > summary")
+              ?.textContent
+              ?.trim();
+
+            courseSection.open = courseName === selectedCourse;
+          });
+
+          document.querySelectorAll(".sidebar details details").forEach((topicSection) => {
+            const topicName = topicSection
+              .querySelector(":scope > summary")
+              ?.textContent
+              ?.trim();
+
+            const parentCourse = topicSection.closest(".sidebar > details");
+            const courseName = parentCourse
+              ?.querySelector(":scope > summary")
+              ?.textContent
+              ?.trim();
+
+            const hasSelectedSubtopic = Array.from(
+              topicSection.querySelectorAll("a")
+            ).some((link) => {
+              const linkParams = new URLSearchParams(
+                new URL(link.href).search
+              );
+
+              return linkParams.get("subtopic") === selectedSubtopic;
+            });
+
+            topicSection.open = Boolean(
+              courseName === selectedCourse &&
+              topicName === selectedTopic &&
+              hasSelectedSubtopic
+            );
+          });
+        </script>
+
+        <section class="extra-section" id="general">
+          <p class="eyebrow">TOOLS FOR LEARNING</p>
+          <h2>General Resources</h2>
+          <p>Calculators, graphing tools, visualisations, and useful mathematical websites.</p>
+        </section>
+
+        <section class="extra-section" id="ia-ee">
+          <p class="eyebrow">INVESTIGATE MATHEMATICS</p>
+          <h2>IA / EE Resources</h2>
+          <p>Research questions, mathematical modelling, exploration planning, and academic writing.</p>
+        </section>
+
+        <section class="extra-section" id="beyond-ib">
+          <p class="eyebrow">GO BEYOND THE SYLLABUS</p>
+          <h2>Beyond IB</h2>
+          <p>Olympiad problems, elegant proofs, number theory, and challenging mathematical ideas.</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
+
+
+
+<style>
+  :root {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #172438;
+    background: #fafaf7;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .topbar {
+    height: 72px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid #e7e8e2;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.06em;
+  }
+
+  .logo span {
+    color: #39866b;
+  }
+
+  nav {
+    display: flex;
+    gap: 24px;
+    color: #586274;
+    font-size: 0.9rem;
+  }
+
+  .page-layout {
+    display: grid;
+    grid-template-columns: 255px minmax(0, 1fr);
+    max-width: 1440px;
+    min-height: calc(100vh - 72px);
+    margin: 0 auto;
+  }
+
+  .sidebar {
+    padding: 35px 24px;
+    background: #f1f3ee;
+    border-right: 1px solid #e1e5dc;
+  }
+
+  .eyebrow {
+    color: #39866b;
+    font-size: 0.7rem;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+  }
+
+  .sidebar h2 {
+    margin: 12px 0 26px;
+    font-size: 1.3rem;
+  }
+
+  .sidebar a[aria-current="page"] {
+    color: #39866b;
+    background: #dcefe5;
+    font-weight: 700;
+    border-radius: 6px;
+    width: fit-content;
+  }
+
+  details {
+    padding: 13px 0;
+    border-bottom: 1px solid #dfe3db;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 650;
+    font-size: 0.91rem;
+  }
+
+  details ul {
+    list-style: none;
+    padding-left: 14px;
+    margin: 12px 0 0;
+  }
+
+  details li {
+    margin: 12px 0;
+    color: #626c7b;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+
+  details li a:hover,
+  .extra-links a:hover {
+    color: #39866b;
+  }
+
+  .extra-links {
+    display: grid;
+    gap: 15px;
+    margin-top: 30px;
+    font-size: 0.88rem;
+  }
+
+  .extra-links .eyebrow {
+    margin-bottom: 0;
+  }
+
+  main {
+    min-width: 0;
+    padding: 48px clamp(22px, 5vw, 64px);
+  }
+
+  .intro {
+    max-width: 680px;
+    margin-bottom: 52px;
+  }
+
+  .intro h1 {
+    margin: 14px 0;
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.06em;
+  }
+
+  .intro > p:last-child,
+  .extra-section > p:last-child {
+    color: #626c7b;
+    line-height: 1.8;
+  }
+
+  .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .section-heading h2,
+  .extra-section h2 {
+    margin: 8px 0 0;
+    font-size: 1.7rem;
+    letter-spacing: -0.04em;
+  }
+
+  .count {
+    color: #626c7b;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+
+  .resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .resource-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 230px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e1e5dc;
+    border-radius: 10px;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+
+  .resource-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px #1724380c;
+  }
+
+  .card-meta,
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.72rem;
+  }
+
+  .card-meta {
+    color: #626c7b;
+  }
+
+  .resource-type {
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: 750;
+  }
+
+  .notes-badge {
+    background: #fbeaea;
+    color: #a33b3b;
+  }
+
+  .exercises-badge {
+    background: #eaf3ed;
+    color: #28604e;
+  }
+
+  .resource-card h3 {
+    margin: 22px 0 8px;
+    font-size: 1.12rem;
+    line-height: 1.4;
+  }
+
+  .resource-card > p {
+    color: #626c7b;
+    font-size: 0.87rem;
+    line-height: 1.7;
+  }
+
+  .card-footer {
+    margin-top: auto;
+    padding-top: 18px;
+    color: #626c7b;
+  }
+
+  .card-footer a {
+    color: #39866b;
+    font-weight: 700;
+  }
+
+  .extra-section {
+    padding: 40px 0;
+    margin-top: 25px;
+    border-top: 1px solid #e1e5dc;
+  }
+
+  @media (max-width: 850px) {
+    .page-layout {
+      grid-template-columns: 215px minmax(0, 1fr);
+    }
+
+    .resource-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .page-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+      border-right: none;
+      border-bottom: 1px solid #e1e5dc;
+      padding: 25px 22px;
+    }
+
+    main {
+      padding: 32px 22px;
+    }
+
+    .intro {
+      margin-bottom: 38px;
+    }
+  }
+
+  .resource-card[hidden] {
+    display: none !important;
+  }
+
+
+  .card-meta-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .hl-badge {
+    padding: 5px 8px;
+    background: #e8eef8;
+    color: #345b91;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 750;
+  }
+
+  nav a {
+    color: #39866b;
+    font-weight: 700;
+  }
+
+  .resource-group {
+    margin-bottom: 42px;
+  }
+
+  .resource-group-heading {
+    margin: 0 0 20px;
+    font-size: 1.35rem;
+    letter-spacing: -0.03em;
+  }
+
+  .exercise-group {
+    margin-bottom: 30px;
+  }
+
+  .exercise-subtopic-heading {
+    margin: 0 0 16px;
+    color: #586274;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+</style>

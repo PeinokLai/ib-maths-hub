@@ -1,0 +1,326 @@
+
+---
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>About | Mathematics Resources</title>
+  </head>
+
+  <body>
+    <header>
+    <a class="logo" href="/">MATH<span>/IB</span></a>
+    <nav>
+        <a href="/#courses">Courses</a>
+        <a href="/resources/">Resources</a>
+        <a href="/about">About</a>
+    </nav>
+    </header>
+
+    <main>
+      <a class="back-button" href="/">← Back</a>
+
+      <p class="eyebrow">ABOUT THIS WEBSITE</p>
+      <h1>Mathematics, Made More Understandable</h1>
+
+      <p class="intro">
+        This website is a collection of mathematics resources designed to
+        help IB students learn, practice, and explore mathematics with
+        confidence.
+      </p>
+
+      <p>
+        From MYP Mathematics in Grades 9 and 10 to the IB Diploma Programme,
+        the goal is to make mathematical ideas easier to understand through
+        clear explanations, worked examples, and useful learning resources.
+      </p>
+
+      <h2>What You'll Find</h2>
+
+
+      <div class="resource-list">
+        <section>
+            <h3>MYP Mathematics</h3>
+            <p>
+              Resources for Grade 9 and Grade 10 students, organised
+              around the IB Middle Years Programme mathematics syllabus.
+            </p>
+        </section>
+
+        <section>
+            <h3>IB Diploma Programme</h3>
+            <p>
+              Topic-based resources for Math AA and Math AI,
+              supporting learning throughout the Diploma Programme.
+            </p>
+        </section>
+
+        <section>
+            <h3>General Resources</h3>
+            <p>
+              Useful mathematical tools, interactive applications,
+              and external resources to support independent learning.
+            </p>
+        </section>
+
+        <section>
+            <h3>IA, EE & Beyond IB</h3>
+            <p>
+              Guidance for Internal Assessments and Extended Essays,
+              alongside further learning opportunities beyond the IB syllabus.
+            </p>
+        </section>
+      </div>
+
+
+      <h2>The Idea Behind It</h2>
+
+      <p>
+        Mathematics is more than memorising formulas and applying procedures.
+        It is about understanding why methods work, recognising patterns,
+        solving problems, and discovering connections between ideas.
+      </p>
+
+      <p>
+        This website aims to make those experiences more accessible by
+        bringing useful resources together in one place.
+      </p>
+
+      <section class="credits">
+        <p class="eyebrow">THE PEOPLE BEHIND IT</p>
+        <h2>Author & Contributor(s)</h2>
+
+        <div class="credit-entry">
+            <h3>Website Author</h3>
+            <p><strong style="color: #39866b;">Peinok Lai</strong></p>
+            <p>
+              Responsible for the website's concept, design, development,
+              and educational resources.
+            </p>
+        </div>
+
+        <div class="credit-entry">
+            <h3>Contributor(s)</h3>
+            <p><strong style="color: #39866b;">Timon Yang</strong></p>
+            <p>
+              Contributed to the development of educational content
+              and helped improve the learning resources on this website.
+            </p>
+        </div>
+      </section>
+
+      <p class="closing">Made for curious mathematics students.</p>
+    </main>
+  </body>
+</html>
+
+<style>
+
+  :root {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #172438;
+    background: #fafaf7;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  * {
+    box-sizing: border-box;
+    }
+
+    body {
+    margin: 0;
+  }
+
+  /* Shared website header */
+  header {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e7e8e2;
+  }
+
+  .logo {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.06em;
+    color: #172438;
+    text-decoration: none;
+  }
+
+  .logo span {
+    color: #39866b;
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+
+  nav a {
+    color: #586274;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: #39866b;
+  }
+
+  /* About page content */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 75px 32px 90px;
+  }
+
+  .eyebrow {
+    color: #39866b;
+    font-size: 0.76rem;
+    font-weight: 750;
+    letter-spacing: 0.13em;
+  }
+
+  h1 {
+    max-width: 800px;
+    margin: 24px 0;
+    font-size: clamp(2.7rem, 6vw, 5rem);
+    line-height: 1.08;
+    letter-spacing: -0.065em;
+  }
+
+  .intro {
+    max-width: 650px;
+    color: #626c7b;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+  h2 {
+    margin: 55px 0 28px;
+    font-size: 2rem;
+    letter-spacing: -0.045em;
+  }
+
+  h3 {
+    margin: 0 0 10px;
+    font-size: 1.2rem;
+  }
+
+  p {
+    line-height: 1.8;
+  }
+
+  .resource-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+    row-gap: 0;
+    margin-top: 12px;
+    border-top: 1px solid #e0e3dc;
+  }
+
+  .resource-list section {
+    padding: 24px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #e0e3dc;
+    border-radius: 0;
+  }
+
+  .resource-list h3 {
+    margin: 0 0 8px;
+    color: #172438;
+  }
+
+  .resource-list p {
+    margin: 0;
+    color: #626c7b;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .closing {
+    margin-top: 36px;
+    color: #39866b;
+    font-weight: 700;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      padding: 0 22px;
+    }
+
+  nav {
+      gap: 14px;
+    }
+
+  nav a {
+      font-size: 0.8rem;
+    }
+
+  main {
+      padding: 55px 22px 70px;
+    }
+
+  .resource-list {
+      grid-template-columns: 1fr;
+    }
+  }
+
+
+  .back-button {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 16px;
+    border: 1px solid #e0e3dc;
+    border-radius: 6px;
+    color: #172438;
+    background: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background 180ms ease, color 180ms ease;
+  }
+
+  .back-button:hover {
+    background: #173c32;
+    color: white;
+  }
+
+  .credits {
+    margin-top: 65px;
+    padding-top: 35px;
+    border-top: 1px solid #e0e3dc;
+  }
+
+  .credits h2 {
+    margin-top: 14px;
+  }
+
+  .credit-entry {
+    margin-top: 28px;
+    max-width: 650px;
+  }
+
+  .credit-entry h3 {
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+  }
+
+  .credit-entry p {
+    margin: 6px 0;
+    color: #626c7b;
+    line-height: 1.8;
+  }
+
+  nav a {
+    color: #39866b;
+    font-weight: 700;
+  }
+</style>
