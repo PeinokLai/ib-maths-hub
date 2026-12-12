@@ -42,6 +42,7 @@ const branches = [
   },
 ];
 
+
 const detailedTopics = {
   "Math AI": {
     "Number and Algebra": [
@@ -69,6 +70,28 @@ const detailedTopics = {
 
 
 const resources = [
+    // Grade 9 · MYP — Sample note
+  {
+    title: "Understanding Number Systems (SAMPLE)",
+    category: "Number",
+    subtopic: "Number Systems and Representations",
+    type: "Notes",
+    description: "A sample set of notes covering different number systems, their properties, and representations.",
+    level: "Grade 9 · MYP",
+    course: "Grade 9 · MYP",
+  },
+
+  // Grade 10 · MYP — Sample note
+  {
+    title: "Understanding Quadratic Functions (SAMPLE)",
+    category: "Algebra",
+    subtopic: "Quadratic Functions",
+    type: "Notes",
+    description: "A sample set of notes introducing quadratic functions, their graphs, and key properties.",
+    level: "Grade 10 · MYP",
+    course: "Grade 10 · MYP",
+  },
+
   // ==================== MATH AI RESOURCES ====================
   
   // ---------- NUMBER AND ALGEBRA ----------
@@ -1659,11 +1682,46 @@ const resources = [
   },
 ];
 
+// Randomly select one Notes resource from each course
+const courses = [
+  "Grade 9 · MYP",
+  "Grade 10 · MYP",
+  "Math AA",
+  "Math AI",
+];
+
+const featuredResources = courses
+  .map((course) => {
+    const courseNotes = resources.filter(
+      (resource) =>
+        resource.course === course &&
+        resource.type === "Notes"
+    );
+
+    if (courseNotes.length === 0) return undefined;
+
+    const randomIndex = Math.floor(
+      Math.random() * courseNotes.length
+    );
+
+    return courseNotes[randomIndex];
+  })
+  .filter(
+    (resource): resource is (typeof resources)[number] =>
+      resource !== undefined
+  );
+
 const selectedTopic = Astro.url.searchParams.get("topic") || "";
 const selectedCourse = Astro.url.searchParams.get("course") || "";
-console.log("Full URL:", Astro.url.href);
-console.log("Course parameter:", Astro.url.searchParams.get("course"));
+console.log("Astro request URL:", Astro.request.url);
+console.log("Astro URL:", Astro.url.href);
+console.log("Request method:", Astro.request.method);
 const selectedSubtopic = Astro.url.searchParams.get("subtopic") || "";
+const isMainResourcesPage = !selectedCourse && !selectedTopic && !selectedSubtopic;
+console.log("Selected course:", selectedCourse);
+console.log("Selected topic:", selectedTopic);
+console.log("Selected subtopic:", selectedSubtopic);
+console.log("Is main page:", isMainResourcesPage);
 
 // Filter resources by the selected course and topic
 const filteredResources = resources.filter((resource) => {
@@ -1808,15 +1866,47 @@ const exerciseGroups = [
         </section>
 
         <section id="resource-list">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">CURATED FOR STUDENTS</p>
-              <h2 id="resource-heading">Featured resources</h2>
-            </div>
-            <span class="count" id="resource-count">4 resources</span>
-          </div>
+          {isMainResourcesPage && (
+            <section id="featured-resources">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">CURATED FOR STUDENTS</p>
+                  <h2>Featured resources</h2>
+                </div>
+                <span class="count">
+                  {featuredResources.length} resources
+                </span>
+              </div>
 
-          
+              <div class="resource-grid featured-grid">
+                {featuredResources.map((resource) => (
+                  <article class="resource-card">
+                    <div class="card-meta">
+                      <div class="card-meta-left">
+                        <span class="resource-type notes-badge">
+                          Notes
+                        </span>
+                        {resource.difficulty === "HL" && (
+                          <span class="hl-badge">HL</span>
+                        )}
+                      </div>
+                      <span>{resource.level}</span>
+                    </div>
+
+                    <h3>{resource.title}</h3>
+                    <p>{resource.description}</p>
+
+                    <div class="card-footer">
+                      <span>{resource.category}</span>
+                      <a href={resource.url} target="_blank">
+                        Explore ↗
+                      </a>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
           {/* NOTES SECTION */}
           {notesResources.length > 0 && (
             <section class="resource-group">
@@ -1914,6 +2004,26 @@ const exerciseGroups = [
           const selectedTopic = params.get("topic");
           const selectedCourse = params.get("course");
           const selectedSubtopic = params.get("subtopic");
+          const featuredResourcesSection = document.querySelector(
+            "#featured-resources"
+          );
+
+          if (featuredResourcesSection) {
+            featuredResourcesSection.hidden = Boolean(
+              selectedCourse || selectedTopic || selectedSubtopic
+            );
+          }
+          const hasResourceFilters = Boolean(
+            selectedCourse || selectedTopic || selectedSubtopic
+          );
+
+          const notesSection = document.querySelector(
+            "#notes-grid"
+          )?.closest(".resource-group");
+
+          if (notesSection) {
+            notesSection.hidden = !hasResourceFilters;
+          }
 
           document.querySelectorAll(".sidebar a").forEach((link) => {
             const linkParams = new URLSearchParams(
@@ -1939,9 +2049,9 @@ const exerciseGroups = [
             }
           });
 
-          const cards = document.querySelectorAll(".resource-card");
-          const count = document.querySelector("#resource-count");
-          const heading = document.querySelector("#resource-heading");
+            const cards = document.querySelectorAll(
+              "#notes-grid .resource-card, .exercise-group .resource-card"
+            );
 
           let visibleCount = 0;
 
@@ -1986,15 +2096,8 @@ const exerciseGroups = [
               ".exercise-group:not([hidden])"
             );
 
-            exercisesSection.hidden = visibleGroups.length === 0;
-          }
-
-          if (selectedTopic && heading) {
-            heading.textContent = selectedTopic;
-          }
-
-          if (count) {
-            count.textContent = `${visibleCount} resources`;
+            exercisesSection.hidden =
+              !hasResourceFilters || visibleGroups.length === 0;
           }
           
           const courseSections = document.querySelectorAll(
