@@ -70,18 +70,45 @@ const detailedTopics = {
 
 
 const resources = [
-    // Grade 9 · MYP — Sample note
+  // ==================== GRADE 9 RESOURCES ====================
   {
-    title: "Understanding Number Systems (SAMPLE)",
+    title: "Number",
     category: "Number",
-    subtopic: "Number Systems and Representations",
     type: "Notes",
-    description: "A sample set of notes covering different number systems, their properties, and representations.",
+    description: "Study notes covering Number for Grade 9 Mathematics.",
     level: "Grade 9 · MYP",
     course: "Grade 9 · MYP",
+    url: "https://krit.club/study-guides/maths/grade-9/ib/number",
+  },
+  {
+    title: "Algebra",
+    category: "Algebra",
+    type: "Notes",
+    description: "Study notes covering Algebra for Grade 9 Mathematics.",
+    level: "Grade 9 · MYP",
+    course: "Grade 9 · MYP",
+    url: "https://krit.club/study-guides/maths/grade-9/ib/algebra",
+  },
+  {
+    title: "Geometry & Trigonometry",
+    category: "Geometry & Trigonometry",
+    type: "Notes",
+    description: "Study notes covering Geometry and Trigonometry for Grade 9 Mathematics.",
+    level: "Grade 9 · MYP",
+    course: "Grade 9 · MYP",
+    url: "https://krit.club/study-guides/maths/grade-9/ib/geometry-and-trigonometry",
+  },
+  {
+    title: "Statistics & Probability",
+    category: "Statistics & Probability",
+    type: "Notes",
+    description: "Study notes covering Statistics and Probability for Grade 9 Mathematics.",
+    level: "Grade 9 · MYP",
+    course: "Grade 9 · MYP",
+    url: "https://krit.club/study-guides/maths/grade-9/ib/statistics-and-probability",
   },
 
-  // Grade 10 · MYP — Sample note
+  // ==================== GRADE 10 RESOURCES ====================
   {
     title: "Understanding Quadratic Functions (SAMPLE)",
     category: "Algebra",
@@ -694,7 +721,7 @@ const resources = [
   // 5A. Differentiation
 
   {
-    title: "5A. Differentiation",
+    title: "Differentiation",
     category: "Calculus",
     subtopic: "5A. Differentiation",
     type: "Notes",
@@ -1680,7 +1707,83 @@ const resources = [
     difficulty: "HL",
     url: "https://www.dropbox.com/scl/fi/m0o11qxja5wxu2619qh37/Math-AA-5.23-MACLAURIN-SERIES-EXTENSION-OF-BINOMIAL-THEOREM.pdf?rlkey=cq8uz3wdxuro2lsgwevbvu719&dl=0"
   },
+
+  // ==================== GENERAL RESOURCES ====================
+
+  {
+    title: "Desmos",
+    category: "General Resources",
+    type: "Tools",
+    description: "Online mathematical tools and resources.",
+    url: "https://www.desmos.com/?lang=en",
+  },
+  {
+    title: "Desmos – Graphing Calculator",
+    category: "General Resources",
+    type: "Tools",
+    description: "Interactive graphing calculator for exploring mathematical functions.",
+    url: "https://www.desmos.com/calculator?lang=en",
+  },
+  {
+    title: "TI-Nspire (GDC) Manual",
+    category: "General Resources",
+    type: "Guide",
+    description: "Online user manual for the TI-Nspire graphing calculator.",
+    url: "https://scientia-education.com/manuals_tinspire/HTML/html_files/welcome.html",
+  },
+  {
+    title: "MadAsMaths",
+    category: "General Resources",
+    type: "Website",
+    description: "Mathematics revision materials, questions and solutions.",
+    url: "https://www.madasmaths.com/",
+  },
+  {
+    title: "DP Mathematics – Christos Nikolaidis",
+    category: "General Resources",
+    type: "Website",
+    description: "Mathematics resources and materials for the IB Diploma Programme.",
+    url: "https://www.christosnikolaidis.com/en/",
+  },
+  {
+    title: "Wolfram Alpha",
+    category: "General Resources",
+    type: "Tools",
+    description: "Computational knowledge engine for mathematical calculations and exploration.",
+    url: "https://www.wolframalpha.com/",
+  },
+
+  // ==================== IA/EE RESOURCES ====================
+  {
+    title: "Example IA Guide",
+    category: "IA / EE Resources",
+    type: "Guide",
+    description: "Guidance for developing a mathematical exploration.",
+    url: "YOUR_URL",
+  },
+
+  // ==================== BEYOND IB ====================
+  {
+    title: "Example Olympiad Problems",
+    category: "Beyond IB",
+    type: "Exercises",
+    description: "Challenging mathematical problems beyond the IB syllabus.",
+    url: "YOUR_URL",
+  },
 ];
+
+const generalResources = resources.filter(
+  (resource) => resource.category === "General Resources"
+);
+
+const iaEeResources = resources.filter(
+  (resource) => resource.category === "IA / EE Resources"
+);
+
+const beyondIbResources = resources.filter(
+  (resource) => resource.category === "Beyond IB"
+);
+
 
 // Collect all Notes resources for browser-side random selection
 const courses = [
@@ -1693,8 +1796,10 @@ const courses = [
 const featuredResources = resources.filter(
   (resource) =>
     courses.includes(resource.course) &&
-    resource.type === "Notes"
+    resource.type === "Notes" &&
+    resource.category !== "General Resources"
 );
+
 
 const selectedTopic = Astro.url.searchParams.get("topic") || "";
 const selectedCourse = Astro.url.searchParams.get("course") || "";
@@ -1896,6 +2001,7 @@ const exerciseGroups = [
               </div>
             </section>
           )}
+
           {/* NOTES SECTION */}
           {notesResources.length > 0 && (
             <section class="resource-group">
@@ -1987,6 +2093,7 @@ const exerciseGroups = [
           )}
 
         </section>
+  
 
         <script>
           const params = new URLSearchParams(window.location.search);
@@ -2166,27 +2273,125 @@ const exerciseGroups = [
               hasSelectedSubtopic
             );
           });
+
+          const backToTopButton = document.querySelector("#back-to-top");
+
+          window.addEventListener("scroll", () => {
+            backToTopButton.classList.toggle("visible", window.scrollY > 300);
+          });
+
+          backToTopButton.addEventListener("click", () => {
+            window.scrollTo({
+              top: 0,
+              behavior: "smooth",
+            });
+          });
         </script>
 
         <section class="extra-section" id="general">
           <p class="eyebrow">TOOLS FOR LEARNING</p>
           <h2>General Resources</h2>
           <p>Calculators, graphing tools, visualisations, and useful mathematical websites.</p>
+
+          {/* GENERAL RESOURCES SECTION */}
+          {generalResources.length > 0 && (
+            <section class="resource-group" id="general-resource-cards">
+              <div class="resource-grid">
+                {generalResources.map((resource) => (
+                  <article class="resource-card">
+                    <div class="card-meta">
+                      <div class="card-meta-left">
+                        <span class="resource-type notes-badge">
+                          {resource.type}
+                        </span>
+                      </div>
+                      <span>General</span>
+                    </div>
+
+                    <h3>{resource.title}</h3>
+                    <p>{resource.description}</p>
+
+                    <div class="card-footer">
+                      <span>General Resources</span>
+                      <a href={resource.url} target="_blank">
+                        Explore ↗
+                      </a>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
         </section>
 
         <section class="extra-section" id="ia-ee">
           <p class="eyebrow">INVESTIGATE MATHEMATICS</p>
           <h2>IA / EE Resources</h2>
           <p>Research questions, mathematical modelling, exploration planning, and academic writing.</p>
+
+          {/* IA / EE RESOURCE CARDS */}
+          <div class="resource-grid" id="ia-ee-resource-cards">
+            {iaEeResources.map((resource) => (
+              <article class="resource-card">
+                <div class="card-meta">
+                  <div class="card-meta-left">
+                    <span class="resource-type notes-badge">
+                      {resource.type}
+                    </span>
+                  </div>
+                  <span>IA / EE</span>
+                </div>
+
+                <h3>{resource.title}</h3>
+                <p>{resource.description}</p>
+
+                <div class="card-footer">
+                  <span>IA / EE Resources</span>
+                  <a href={resource.url} target="_blank">
+                    Explore ↗
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
         </section>
 
         <section class="extra-section" id="beyond-ib">
           <p class="eyebrow">GO BEYOND THE SYLLABUS</p>
           <h2>Beyond IB</h2>
           <p>Olympiad problems, elegant proofs, number theory, and challenging mathematical ideas.</p>
+
+          {/* BEYOND IB RESOURCE CARDS */}
+          <div class="resource-grid" id="beyond-ib-resource-cards">
+            {beyondIbResources.map((resource) => (
+              <article class="resource-card">
+                <div class="card-meta">
+                  <div class="card-meta-left">
+                    <span class="resource-type notes-badge">
+                      {resource.type}
+                    </span>
+                  </div>
+                  <span>Beyond IB</span>
+                </div>
+
+                <h3>{resource.title}</h3>
+                <p>{resource.description}</p>
+
+                <div class="card-footer">
+                  <span>Beyond IB</span>
+                  <a href={resource.url} target="_blank">
+                    Explore ↗
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
         </section>
       </main>
     </div>
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">
+      ↑
+    </button>
   </body>
 </html>
 
@@ -2429,8 +2634,17 @@ const exerciseGroups = [
   }
 
   .card-footer a {
-    color: #39866b;
+    display: inline-block;
+    padding: 8px 14px;
+    background: #39866b;
+    color: #ffffff;
     font-weight: 700;
+    border-radius: 6px;
+    transition: background 160ms ease;
+  }
+
+  .card-footer a:hover {
+    background: #28664f;
   }
 
   .extra-section {
@@ -2513,5 +2727,37 @@ const exerciseGroups = [
     color: #586274;
     font-size: 1rem;
     font-weight: 700;
+  }
+
+  #back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: #39866b;
+    color: white;
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1;
+    padding-bottom: 5px;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  #back-to-top:hover {
+    background: #2e6f58;
+    transform: translateY(-3px);
+  }
+
+  #back-to-top.visible {
+    display: flex;
   }
 </style>
