@@ -1,5 +1,6 @@
 
 ---
+import ResourceCard from "../../components/ResourceCard.astro";
 
 const branches = [
   {
@@ -69,7 +70,7 @@ const detailedTopics = {
 };
 
 
-const resources = [
+const grade9Resources = [
   // ==================== GRADE 9 RESOURCES ====================
   {
     title: "Number (Grade 9)",
@@ -108,6 +109,9 @@ const resources = [
     url: "https://krit.club/study-guides/maths/grade-9/ib/statistics-and-probability",
   },
 
+];
+
+const grade10Resources = [
   // ==================== GRADE 10 RESOURCES ====================
 
   // ==========================================
@@ -268,6 +272,9 @@ const resources = [
   },
 
 
+];
+
+const mathAIResources = [
   // ==================== MATH AI RESOURCES ====================
   
   // ---------- NUMBER AND ALGEBRA ----------
@@ -1031,6 +1038,9 @@ const resources = [
     url: "https://www.dropbox.com/scl/fi/3n1p997ipl7yr0ne893v7/MAI-5.20-5.21-COUPLED-DIFFERENTIAL-EQUATIONS.pdf?rlkey=f6l167vxdsquw5l8fk8a3m0y8&dl=0"
   },
   
+];
+
+const mathAAResources = [
   // ==================== MATH AA RESOURCES ====================
 
   // ---------- NUMBER AND ALGEBRA ----------
@@ -1857,6 +1867,9 @@ const resources = [
     url: "https://www.dropbox.com/scl/fi/m0o11qxja5wxu2619qh37/Math-AA-5.23-MACLAURIN-SERIES-EXTENSION-OF-BINOMIAL-THEOREM.pdf?rlkey=cq8uz3wdxuro2lsgwevbvu719&dl=0"
   },
 
+];
+
+const otherResources = [
   // ==================== GENERAL RESOURCES ====================
 
   {
@@ -1972,26 +1985,27 @@ const resources = [
   },
 ];
 
-const generalResources = resources.filter(
-  (resource) => resource.category === "General Resources"
-);
+const resources = [
+  ...grade9Resources,
+  ...grade10Resources,
+  ...mathAAResources,
+  ...mathAIResources,
+  ...otherResources,
+];
 
-const iaEeResources = resources.filter(
-  (resource) => resource.category === "IA / EE Resources"
-);
-
-const beyondIbResources = resources.filter(
-  (resource) => resource.category === "Beyond IB"
+const { generalResources, iaEeResources, beyondIbResources } = resources.reduce(
+  (groups, resource) => {
+    if (resource.category === "General Resources") groups.generalResources.push(resource);
+    if (resource.category === "IA / EE Resources") groups.iaEeResources.push(resource);
+    if (resource.category === "Beyond IB") groups.beyondIbResources.push(resource);
+    return groups;
+  },
+  { generalResources: [], iaEeResources: [], beyondIbResources: [] }
 );
 
 
 // Collect all Notes resources for browser-side random selection
-const courses = [
-  "Grade 9 · MYP",
-  "Grade 10 · MYP",
-  "Math AA",
-  "Math AI",
-];
+const courses = branches.map((branch) => branch.name);
 
 const featuredResources = resources.filter(
   (resource) =>
@@ -2033,25 +2047,30 @@ const exerciseResources = filteredResources.filter(
 );
 
 
-// Create exercise groups for Math AA, Math AI, and Grade 10
-const exerciseGroups = [
+// Group Math AA exercises by subtopic; keep Math AI and Grade 10 together.
+const aaExerciseSubtopics = [
   ...new Set(
-    exerciseResources.map((resource) =>
-      resource.course === "Math AA"
-        ? resource.exerciseSubtopic
-        : ""
-    )
+    exerciseResources
+      .filter((resource) => resource.course === "Math AA")
+      .map((resource) => resource.exerciseSubtopic)
   ),
-]
-  .map((subtopic) => ({
+];
+
+const exerciseGroups = [
+  ...aaExerciseSubtopics.map((subtopic) => ({
     subtopic,
-    resources: exerciseResources.filter((resource) =>
-      resource.course === "Math AA"
-        ? resource.exerciseSubtopic === subtopic
-        : !subtopic &&
-          ["Math AI", "Grade 10 · MYP"].includes(resource.course)
+    resources: exerciseResources.filter(
+      (resource) =>
+        resource.course === "Math AA" && resource.exerciseSubtopic === subtopic
     ),
-  }));
+  })),
+  {
+    subtopic: "",
+    resources: exerciseResources.filter((resource) =>
+      ["Math AI", "Grade 10 · MYP"].includes(resource.course)
+    ),
+  },
+];
 
 ---
 
@@ -2166,33 +2185,12 @@ const exerciseGroups = [
 
               <div class="resource-grid featured-grid">
                 {featuredResources.map((resource) => (
-                  <article
-                    class="resource-card"
-                    data-featured-course={resource.course}
+                  <ResourceCard
+                    resource={resource}
+                    badge="Notes"
+                    featuredCourse={resource.course}
                     hidden
-                  >
-                    <div class="card-meta">
-                      <div class="card-meta-left">
-                        <span class="resource-type notes-badge">
-                          Notes
-                        </span>
-                        {resource.difficulty === "HL" && (
-                          <span class="hl-badge">HL</span>
-                        )}
-                      </div>
-                      <span>{resource.level}</span>
-                    </div>
-
-                    <h3>{resource.title}</h3>
-                    <p>{resource.description}</p>
-
-                    <div class="card-footer">
-                      <span>{resource.category}</span>
-                      <a href={resource.url} target="_blank">
-                        Explore ↗
-                      </a>
-                    </div>
-                  </article>
+                  />
                 ))}
               </div>
             </section>
@@ -2205,34 +2203,7 @@ const exerciseGroups = [
 
               <div class="resource-grid" id="notes-grid">
                 {notesResources.map((resource) => (
-                  <article
-                    class="resource-card"
-                    data-category={resource.category}
-                    data-course={resource.course}
-                    data-subtopic={resource.subtopic || ""}
-                  >
-                    <div class="card-meta">
-                      <div class="card-meta-left">
-                        <span class="resource-type notes-badge">
-                          {resource.type}
-                        </span>
-                        {resource.difficulty === "HL" && (
-                          <span class="hl-badge">HL</span>
-                        )}
-                      </div>
-                      <span>{resource.level}</span>
-                    </div>
-
-                    <h3>{resource.title}</h3>
-                    <p>{resource.description}</p>
-
-                    <div class="card-footer">
-                      <span>{resource.category}</span>
-                      <a href={resource.url} target="_blank">
-                        Explore ↗
-                      </a>
-                    </div>
-                  </article>
+                  <ResourceCard resource={resource} dataAttributes />
                 ))}
               </div>
             </section>
@@ -2253,34 +2224,12 @@ const exerciseGroups = [
 
                   <div class="resource-grid">
                     {group.resources.map((resource) => (
-                      <article
-                        class="resource-card"
-                        data-category={resource.category}
-                        data-course={resource.course}
-                        data-subtopic={resource.exerciseSubtopic || resource.subtopic || ""}
-                      >
-                        <div class="card-meta">
-                          <div class="card-meta-left">
-                            <span class="resource-type exercises-badge">
-                              {resource.type}
-                            </span>
-                            {resource.difficulty === "HL" && (
-                              <span class="hl-badge">HL</span>
-                            )}
-                          </div>
-                          <span>{resource.level}</span>
-                        </div>
-
-                        <h3>{resource.title}</h3>
-                        <p>{resource.description}</p>
-
-                        <div class="card-footer">
-                          <span>{resource.category}</span>
-                          <a href={resource.url} target="_blank">
-                            Explore ↗
-                          </a>
-                        </div>
-                      </article>
+                      <ResourceCard
+                        resource={resource}
+                        badgeClass="exercises-badge"
+                        dataAttributes
+                        dataSubtopic={resource.exerciseSubtopic || resource.subtopic || ""}
+                      />
                     ))}
                   </div>
                 </div>
@@ -2509,7 +2458,7 @@ const exerciseGroups = [
 
                     <div class="card-footer">
                       <span>General Resources</span>
-                      <a href={resource.url} target="_blank">
+                      <a href={resource.url} target="_blank" rel="noopener noreferrer">
                         Explore ↗
                       </a>
                     </div>
@@ -2543,7 +2492,7 @@ const exerciseGroups = [
 
                 <div class="card-footer">
                   <span>IA / EE Resources</span>
-                  <a href={resource.url} target="_blank">
+                  <a href={resource.url} target="_blank" rel="noopener noreferrer">
                     Explore ↗
                   </a>
                 </div>
@@ -2575,7 +2524,7 @@ const exerciseGroups = [
 
                 <div class="card-footer">
                   <span>Beyond IB</span>
-                  <a href={resource.url} target="_blank">
+                  <a href={resource.url} target="_blank" rel="noopener noreferrer">
                     Explore ↗
                   </a>
                 </div>

@@ -1,0 +1,137 @@
+---
+const {
+  resource,
+  badge = resource.type,
+  badgeClass = "notes-badge",
+  label = resource.level,
+  dataAttributes = false,
+  dataSubtopic = resource.subtopic || "",
+  featuredCourse,
+  hidden = false,
+} = Astro.props;
+---
+
+<article
+  class="resource-card"
+  data-category={dataAttributes ? resource.category : undefined}
+  data-course={dataAttributes ? resource.course : undefined}
+  data-subtopic={dataAttributes ? dataSubtopic : undefined}
+  data-featured-course={featuredCourse}
+  hidden={hidden}
+>
+  <div class="card-meta">
+    <div class="card-meta-left">
+      <span class={`resource-type ${badgeClass}`}>{badge}</span>
+      {resource.difficulty === "HL" && <span class="hl-badge">HL</span>}
+    </div>
+    <span>{label}</span>
+  </div>
+
+  <h3>{resource.title}</h3>
+  <p>{resource.description}</p>
+
+  <div class="card-footer">
+    <span>{resource.category}</span>
+    <a href={resource.url} target="_blank" rel="noopener noreferrer">
+      Explore ↗
+    </a>
+  </div>
+</article>
+
+<style>
+  .resource-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 230px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e1e5dc;
+    border-radius: 10px;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+
+  .resource-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px #1724380c;
+  }
+
+  .card-meta,
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.72rem;
+  }
+
+  .card-meta,
+  .card-footer {
+    color: #626c7b;
+  }
+
+  .resource-type {
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: 750;
+  }
+
+  .notes-badge {
+    background: #fbeaea;
+    color: #a33b3b;
+  }
+
+  .exercises-badge {
+    background: #eaf3ed;
+    color: #28604e;
+  }
+
+  h3 {
+    margin: 22px 0 8px;
+    font-size: 1.12rem;
+    line-height: 1.4;
+  }
+
+  article > p {
+    color: #626c7b;
+    font-size: 0.87rem;
+    line-height: 1.7;
+  }
+
+  .card-footer {
+    margin-top: auto;
+    padding-top: 18px;
+  }
+
+  .card-footer a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #39866b;
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: background 160ms ease;
+  }
+
+  .card-footer a:hover {
+    background: #28664f;
+  }
+
+  .card-meta-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .hl-badge {
+    padding: 5px 8px;
+    background: #e8eef8;
+    color: #345b91;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 750;
+  }
+
+  .resource-card[hidden] {
+    display: none !important;
+  }
+</style>
